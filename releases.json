@@ -36,6 +36,18 @@
       "status_el": "Σε έλεγχο Play · beta + production",
       "next_en": "Wait for Play approval, then live at 100% on both channels.",
       "next_el": "Αναμονή έγκρισης Play, μετά live 100% και στα δύο κανάλια."
+    },
+    {
+      "key": "local",
+      "version": "2.3.0",
+      "code": 37,
+      "notes_en": "On the developer phone: Zen Player overlay controls with PiP on page videos.",
+      "notes_el": "Στο κινητό του developer: Zen Player, δικά μας controls με PiP πάνω στα video της σελίδας.",
+      "date": "23/12/2026",
+      "status_en": "Building locally",
+      "status_el": "Χτίζεται τοπικά",
+      "next_en": "Phone test, then beta after 2.2.0 approval.",
+      "next_el": "Τεστ στο κινητό, μετά beta αφού εγκριθεί η 2.2.0."
     }
   ],
   "history": [
