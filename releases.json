@@ -41,13 +41,13 @@
       "key": "local",
       "version": "2.2.0",
       "code": 36,
-      "notes_en": "On the developer phone: redesigned release map, ZenVault delete confirmation, thumbnail fix.",
-      "notes_el": "Στο κινητό του developer: νέος χάρτης εκδόσεων, επιβεβαίωση διαγραφής ZenVault, διόρθωση μικρογραφιών.",
+      "notes_en": "On the developer phone: debug report by email, bundled dev tools, thumbnail and JS bridge fixes, redesigned release map.",
+      "notes_el": "Στο κινητό του developer: αναφορά σφαλμάτων με email, ενσωματωμένα εργαλεία προγραμματιστή, διορθώσεις μικρογραφιών και JS bridge, νέος χάρτης εκδόσεων.",
       "date": "23/12/2026",
       "status_en": "Built locally · APK/AAB ready",
       "status_el": "Χτισμένη τοπικά · APK/AAB έτοιμα",
-      "next_en": "Test on the phone, then beta.",
-      "next_el": "Τεστ στο κινητό, μετά beta."
+      "next_en": "Final phone test, then beta on developer go-ahead.",
+      "next_el": "Τελικό τεστ στο κινητό, μετά beta με το οκ του developer."
     }
   ],
   "history": [
