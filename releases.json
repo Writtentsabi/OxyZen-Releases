@@ -1,56 +1,51 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "lanes": [
     {
       "key": "production",
-      "version": "2.1.0",
-      "code": 26,
-      "notes_en": "Live for everyone since 21 Dec.",
-      "notes_el": "Διαθέσιμη σε όλους από 21 Δεκ.",
-      "date": "21/12/2026",
+      "version": "2.2.0",
+      "code": 36,
+      "notes_en": "Live for everyone: debug report by email, built-in dev tools, thumbnail fixes, release map.",
+      "notes_el": "Διαθέσιμη σε όλους: αναφορά σφαλμάτων με email, εργαλεία προγραμματιστή, διορθώσεις μικρογραφιών, χάρτης εκδόσεων.",
+      "date": "24/12/2026",
       "status_en": "Live on Play · 100%",
       "status_el": "Live στο Play · 100%",
-      "next_en": "2.2.0 submitted, replaces this after Play review.",
-      "next_el": "Η 2.2.0 υποβλήθηκε, αντικαθιστά αυτήν μετά τον έλεγχο Play."
+      "next_en": "2.3.0 Zen Player testing, beta first.",
+      "next_el": "Δοκιμή Zen Player 2.3.0, πρώτα beta."
     },
     {
       "key": "beta",
-      "version": "2.1.8",
-      "code": 34,
-      "notes_en": "Open testing: release map, Gmail login capture fix.",
-      "notes_el": "Ανοικτή δοκιμή: χάρτης εκδόσεων, διόρθωση αποθήκευσης Gmail.",
-      "date": "23/12/2026",
-      "status_en": "Open testing · live for testers",
-      "status_el": "Open testing · live στους testers",
-      "next_en": "2.2.0 submitted, replaces this after Play review.",
-      "next_el": "Η 2.2.0 υποβλήθηκε, αντικαθιστά αυτήν μετά τον έλεγχο Play."
-    },
-    {
-      "key": "review",
       "version": "2.2.0",
       "code": 36,
-      "notes_en": "Submitted for Play review for both open testing and production: debug report by email, built-in dev tools, thumbnail fixes.",
-      "notes_el": "Υποβλήθηκε για έλεγχο Play και για open testing και για production: αναφορά σφαλμάτων με email, εργαλεία προγραμματιστή, διορθώσεις μικρογραφιών.",
-      "date": "23/12/2026",
-      "status_en": "In Play review · beta + production",
-      "status_el": "Σε έλεγχο Play · beta + production",
-      "next_en": "Wait for Play approval, then live at 100% on both channels.",
-      "next_el": "Αναμονή έγκρισης Play, μετά live 100% και στα δύο κανάλια."
+      "notes_en": "Open testing on the same build as production.",
+      "notes_el": "Ανοικτή δοκιμή στο ίδιο build με την production.",
+      "date": "24/12/2026",
+      "status_en": "Open testing · live for testers",
+      "status_el": "Open testing · live στους testers",
+      "next_en": "2.3.0 beta after phone test.",
+      "next_el": "Beta 2.3.0 μετά το τεστ στο κινητό."
     },
     {
       "key": "local",
       "version": "2.3.0",
       "code": 37,
-      "notes_en": "On the developer phone: Zen Player overlay controls with PiP on page videos.",
-      "notes_el": "Στο κινητό του developer: Zen Player, δικά μας controls με PiP πάνω στα video της σελίδας.",
+      "notes_en": "Zen Player: overlay controls plus native ExoPlayer for direct streams, PiP.",
+      "notes_el": "Zen Player: overlay controls και native ExoPlayer για direct streams, PiP.",
       "date": "23/12/2026",
-      "status_en": "Building locally",
-      "status_el": "Χτίζεται τοπικά",
-      "next_en": "Phone test, then beta after 2.2.0 approval.",
-      "next_el": "Τεστ στο κινητό, μετά beta αφού εγκριθεί η 2.2.0."
+      "status_en": "On the developer phone",
+      "status_el": "Στο κινητό του developer",
+      "next_en": "Phone test, then beta only.",
+      "next_el": "Τεστ στο κινητό, μετά μόνο beta."
     }
   ],
   "history": [
+    {
+      "version": "2.1.8",
+      "code": 34,
+      "notes_en": "Release map, Gmail login capture fix.",
+      "notes_el": "Χάρτης εκδόσεων, διόρθωση αποθήκευσης Gmail.",
+      "date": "23/12/2026"
+    },
     {
       "version": "2.1.6",
       "code": 32,
