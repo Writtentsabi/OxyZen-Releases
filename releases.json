@@ -15,27 +15,15 @@
     },
     {
       "key": "beta",
-      "version": "2.1.6",
-      "code": 32,
-      "notes_en": "Open testing: ZenVault polish, translations, masked password, copy and edit.",
-      "notes_el": "Ανοικτή δοκιμή: περιποίηση ZenVault, μεταφράσεις, κωδικός με αστεράκια, αντιγραφή και επεξεργασία.",
+      "version": "2.1.8",
+      "code": 34,
+      "notes_en": "Open testing: release map, Gmail login capture fix.",
+      "notes_el": "Ανοικτή δοκιμή: χάρτης εκδόσεων, διόρθωση αποθήκευσης Gmail.",
       "date": "23/12/2026",
       "status_en": "Open testing · live for testers",
       "status_el": "Open testing · live στους testers",
-      "next_en": "Install from Play and test.",
-      "next_el": "Εγκατάσταση από Play και τεστ."
-    },
-    {
-      "key": "review",
-      "version": "2.1.8",
-      "code": 34,
-      "notes_en": "In Play review: release map and Gmail login capture fix.",
-      "notes_el": "Σε έλεγχο Play: χάρτης εκδόσεων και διόρθωση αποθήκευσης Gmail.",
-      "date": "23/12/2026",
-      "status_en": "In Play review",
-      "status_el": "Σε έλεγχο Play",
-      "next_en": "Wait for Play approval.",
-      "next_el": "Αναμονή έγκρισης Play."
+      "next_en": "Superseded by 2.2.0 beta once submitted.",
+      "next_el": "Θα αντικατασταθεί από τη beta 2.2.0 μόλις υποβληθεί."
     },
     {
       "key": "local",
@@ -51,6 +39,13 @@
     }
   ],
   "history": [
+    {
+      "version": "2.1.6",
+      "code": 32,
+      "notes_en": "ZenVault polish, translations, masked password, copy and edit.",
+      "notes_el": "Περιποίηση ZenVault, μεταφράσεις, κωδικός με αστεράκια, αντιγραφή και επεξεργασία.",
+      "date": "23/12/2026"
+    },
     {
       "version": "2.1.5",
       "code": 31,
