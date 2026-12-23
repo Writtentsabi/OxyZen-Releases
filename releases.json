@@ -10,8 +10,8 @@
       "date": "21/12/2026",
       "status_en": "Live on Play · 100%",
       "status_el": "Live στο Play · 100%",
-      "next_en": "Clean test of the beta build, then production.",
-      "next_el": "Καθαρό τεστ της beta, μετά production."
+      "next_en": "2.2.0 submitted, replaces this after Play review.",
+      "next_el": "Η 2.2.0 υποβλήθηκε, αντικαθιστά αυτήν μετά τον έλεγχο Play."
     },
     {
       "key": "beta",
@@ -22,20 +22,20 @@
       "date": "23/12/2026",
       "status_en": "Open testing · live for testers",
       "status_el": "Open testing · live στους testers",
-      "next_en": "Superseded by 2.2.0 beta once submitted.",
-      "next_el": "Θα αντικατασταθεί από τη beta 2.2.0 μόλις υποβληθεί."
+      "next_en": "2.2.0 submitted, replaces this after Play review.",
+      "next_el": "Η 2.2.0 υποβλήθηκε, αντικαθιστά αυτήν μετά τον έλεγχο Play."
     },
     {
-      "key": "local",
+      "key": "review",
       "version": "2.2.0",
       "code": 36,
-      "notes_en": "On the developer phone: debug report by email, bundled dev tools, thumbnail and JS bridge fixes, redesigned release map.",
-      "notes_el": "Στο κινητό του developer: αναφορά σφαλμάτων με email, ενσωματωμένα εργαλεία προγραμματιστή, διορθώσεις μικρογραφιών και JS bridge, νέος χάρτης εκδόσεων.",
+      "notes_en": "Submitted for Play review for both open testing and production: debug report by email, built-in dev tools, thumbnail fixes.",
+      "notes_el": "Υποβλήθηκε για έλεγχο Play και για open testing και για production: αναφορά σφαλμάτων με email, εργαλεία προγραμματιστή, διορθώσεις μικρογραφιών.",
       "date": "23/12/2026",
-      "status_en": "Built locally · APK/AAB ready",
-      "status_el": "Χτισμένη τοπικά · APK/AAB έτοιμα",
-      "next_en": "Final phone test, then beta on developer go-ahead.",
-      "next_el": "Τελικό τεστ στο κινητό, μετά beta με το οκ του developer."
+      "status_en": "In Play review · beta + production",
+      "status_el": "Σε έλεγχο Play · beta + production",
+      "next_en": "Wait for Play approval, then live at 100% on both channels.",
+      "next_el": "Αναμονή έγκρισης Play, μετά live 100% και στα δύο κανάλια."
     }
   ],
   "history": [
