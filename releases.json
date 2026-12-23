@@ -10,27 +10,33 @@
     },
     {
       "key": "beta",
-      "version": "2.1.5",
-      "code": 31,
-      "notes_en": "Open testing: local site icons, manual login capture into ZenVault.",
-      "notes_el": "Ανοικτή δοκιμή: τοπικά εικονίδια, χειροκίνητη αποθήκευση στο ZenVault."
+      "version": "2.1.6",
+      "code": 32,
+      "notes_en": "Open testing: ZenVault polish, translations, masked password, copy and edit.",
+      "notes_el": "Ανοικτή δοκιμή: περιποίηση ZenVault, μεταφράσεις, κωδικός με αστεράκια, αντιγραφή και επεξεργασία."
     },
     {
       "key": "review",
-      "version": "2.1.6",
-      "code": 32,
-      "notes_en": "In Play review: ZenVault polish, translations, masked password, copy and edit.",
-      "notes_el": "Σε έλεγχο Play: περιποίηση ZenVault, μεταφράσεις, κωδικός με αστεράκια, αντιγραφή και επεξεργασία."
+      "version": "2.1.8",
+      "code": 34,
+      "notes_en": "In Play review: release map and Gmail login capture fix.",
+      "notes_el": "Σε έλεγχο Play: χάρτης εκδόσεων και διόρθωση αποθήκευσης Gmail."
     },
     {
       "key": "local",
-      "version": "2.1.8",
-      "code": 34,
-      "notes_en": "On the developer phone: Gmail login capture fix and this release map.",
-      "notes_el": "Στο κινητό του developer: διόρθωση αποθήκευσης Gmail και αυτός ο χάρτης εκδόσεων."
+      "version": "2.1.9",
+      "code": 35,
+      "notes_en": "Next: release map redesigned like the Messenger map, in Zen theme.",
+      "notes_el": "Επόμενη: χάρτης εκδόσεων όπως στο Messenger, με θέμα Zen."
     }
   ],
   "history": [
+    {
+      "version": "2.1.5",
+      "code": 31,
+      "notes_en": "Local site icons, manual login capture into ZenVault.",
+      "notes_el": "Τοπικά εικονίδια, χειροκίνητη αποθήκευση στο ZenVault."
+    },
     {
       "version": "2.1.4",
       "code": 30,
