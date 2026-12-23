@@ -10,8 +10,8 @@
       "date": "24/12/2026",
       "status_en": "Live on Play · 100%",
       "status_el": "Live στο Play · 100%",
-      "next_en": "2.3.0 Zen Player testing, beta first.",
-      "next_el": "Δοκιμή Zen Player 2.3.0, πρώτα beta."
+      "next_en": "Next feature to be decided.",
+      "next_el": "Επόμενη λειτουργία προς απόφαση."
     },
     {
       "key": "beta",
@@ -22,20 +22,8 @@
       "date": "24/12/2026",
       "status_en": "Open testing · live for testers",
       "status_el": "Open testing · live στους testers",
-      "next_en": "2.3.0 beta after phone test.",
-      "next_el": "Beta 2.3.0 μετά το τεστ στο κινητό."
-    },
-    {
-      "key": "local",
-      "version": "2.3.0",
-      "code": 37,
-      "notes_en": "Zen Player: overlay controls plus native ExoPlayer for direct streams, PiP.",
-      "notes_el": "Zen Player: overlay controls και native ExoPlayer για direct streams, PiP.",
-      "date": "23/12/2026",
-      "status_en": "On the developer phone",
-      "status_el": "Στο κινητό του developer",
-      "next_en": "Phone test, then beta only.",
-      "next_el": "Τεστ στο κινητό, μετά μόνο beta."
+      "next_en": "Next feature to be decided.",
+      "next_el": "Επόμενη λειτουργία προς απόφαση."
     }
   ],
   "history": [
