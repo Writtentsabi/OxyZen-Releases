@@ -28,9 +28,9 @@
     {
       "key": "local",
       "version": "2.2.1",
-      "code": 39,
-      "notes_en": "Settings icons and reorder, tonal action rows, conditional debug/custom fields.",
-      "notes_el": "Εικονίδια και νέα σειρά ρυθμίσεων, ήπιες γραμμές ενεργειών, πεδία debug/custom μόνο όταν χρειάζονται.",
+      "code": 41,
+      "notes_en": "Settings polish package (aligned compact rows, outlined action rows with chevrons) and 120s Zen chat timeout for YouTube video analysis.",
+      "notes_el": "Πακέτο περιποίησης ρυθμίσεων (ευθυγραμμισμένες συμπαγείς γραμμές, outlined ενέργειες με βελάκια) και όριο 120s στη συνομιλία Zen για ανάλυση YouTube βίντεο.",
       "date": "24/12/2026",
       "status_en": "Local build · awaiting phone test",
       "status_el": "Τοπικό build · για δοκιμή στο κινητό",
