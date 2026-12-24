@@ -22,20 +22,32 @@
       "date": "24/12/2026",
       "status_en": "Open testing · live for testers",
       "status_el": "Open testing · live στους testers",
-      "next_en": "Next feature to be decided.",
-      "next_el": "Επόμενη λειτουργία προς απόφαση."
+      "next_en": "2.2.1 (48) in Play review.",
+      "next_el": "Η 2.2.1 (48) σε έλεγχο Play."
+    },
+    {
+      "key": "review",
+      "version": "2.2.1",
+      "code": 48,
+      "notes_en": "Settings icons and order; single Eruda gear that drags without pull-to-refresh conflict; Zen chat watches public YouTube links.",
+      "notes_el": "Εικονίδια και σειρά ρυθμίσεων· ένα γρανάζι Eruda χωρίς σύγκρουση με το refresh· ο Zen βλέπει δημόσια YouTube links.",
+      "date": "24/12/2026",
+      "status_en": "Open testing · in Play review",
+      "status_el": "Open testing · σε έλεγχο Play",
+      "next_en": "Goes live for testers after approval; production needs a separate OK.",
+      "next_el": "Live στους testers μετά την έγκριση· η production θέλει ξεχωριστό OK."
     },
     {
       "key": "local",
       "version": "2.2.1",
-      "code": 48,
-      "notes_en": "Settings polish package, action rows scale with text size, theme segments stack vertically at large text scales, single Eruda gear and none on the start page, 120s Zen chat timeout for YouTube video analysis.",
-      "notes_el": "Πακέτο περιποίησης ρυθμίσεων, οι γραμμές ενεργειών κλιμακώνονται με το κείμενο, τα τμήματα θέματος στοιβάζονται κάθετα σε μεγάλες κλίμακες, ένα μόνο γρανάζι Eruda και κανένα στην αρχική, όριο 120s στη συνομιλία Zen για ανάλυση YouTube βίντεο.",
+      "code": 49,
+      "notes_en": "Downloads go through the Tor SOCKS proxy when Tor is on, never the system DownloadManager; fail closed.",
+      "notes_el": "Οι λήψεις περνούν από το Tor SOCKS όταν το Tor είναι ανοιχτό, ποτέ από τον DownloadManager· fail closed.",
       "date": "24/12/2026",
       "status_en": "Local build · awaiting phone test",
       "status_el": "Τοπικό build · για δοκιμή στο κινητό",
-      "next_en": "Open-testing beta after a clean phone test.",
-      "next_el": "Beta ανοικτής δοκιμής μετά από καθαρή δοκιμή στο κινητό."
+      "next_en": "Phone test, then beta after 2.2.1 (48) clears review.",
+      "next_el": "Δοκιμή στο κινητό, μετά beta αφού η 2.2.1 (48) περάσει τον έλεγχο."
     }
   ],
   "history": [
