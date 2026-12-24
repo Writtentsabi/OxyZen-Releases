@@ -24,6 +24,18 @@
       "status_el": "Open testing · live στους testers",
       "next_en": "Next feature to be decided.",
       "next_el": "Επόμενη λειτουργία προς απόφαση."
+    },
+    {
+      "key": "local",
+      "version": "2.2.1",
+      "code": 38,
+      "notes_en": "Icons for ZenVault, release map and debug report buttons; settings reordered.",
+      "notes_el": "Εικονίδια στα κουμπιά ZenVault, χάρτη εκδόσεων και αναφοράς σφαλμάτων· νέα σειρά ρυθμίσεων.",
+      "date": "24/12/2026",
+      "status_en": "Local build · awaiting phone test",
+      "status_el": "Τοπικό build · για δοκιμή στο κινητό",
+      "next_en": "Open-testing beta after a clean phone test.",
+      "next_el": "Beta ανοικτής δοκιμής μετά από καθαρή δοκιμή στο κινητό."
     }
   ],
   "history": [
