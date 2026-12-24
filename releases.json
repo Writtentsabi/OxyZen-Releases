@@ -28,9 +28,9 @@
     {
       "key": "local",
       "version": "2.2.1",
-      "code": 44,
-      "notes_en": "Settings polish package, action rows scale with text size, theme segments stack vertically at large text scales, capped title sizes, 120s Zen chat timeout for YouTube video analysis.",
-      "notes_el": "Πακέτο περιποίησης ρυθμίσεων, οι γραμμές ενεργειών κλιμακώνονται με το κείμενο, τα τμήματα θέματος στοιβάζονται κάθετα σε μεγάλες κλίμακες, όριο μεγέθους τίτλων, όριο 120s στη συνομιλία Zen για ανάλυση YouTube βίντεο.",
+      "code": 45,
+      "notes_en": "Settings polish package, action rows scale with text size, theme segments stack vertically at large text scales, single Eruda gear and none on the start page, 120s Zen chat timeout for YouTube video analysis.",
+      "notes_el": "Πακέτο περιποίησης ρυθμίσεων, οι γραμμές ενεργειών κλιμακώνονται με το κείμενο, τα τμήματα θέματος στοιβάζονται κάθετα σε μεγάλες κλίμακες, ένα μόνο γρανάζι Eruda και κανένα στην αρχική, όριο 120s στη συνομιλία Zen για ανάλυση YouTube βίντεο.",
       "date": "24/12/2026",
       "status_en": "Local build · awaiting phone test",
       "status_el": "Τοπικό build · για δοκιμή στο κινητό",
