@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "lanes": [
     {
       "key": "production",
@@ -15,27 +15,15 @@
     },
     {
       "key": "beta",
-      "version": "2.2.0",
-      "code": 36,
-      "notes_en": "Open testing on the same build as production.",
-      "notes_el": "Ανοικτή δοκιμή στο ίδιο build με την production.",
-      "date": "24/12/2026",
-      "status_en": "Open testing · live for testers",
-      "status_el": "Open testing · live στους testers",
-      "next_en": "2.2.1 (48) in Play review.",
-      "next_el": "Η 2.2.1 (48) σε έλεγχο Play."
-    },
-    {
-      "key": "review",
       "version": "2.2.1",
       "code": 48,
       "notes_en": "Settings icons and order; single Eruda gear that drags without pull-to-refresh conflict; Zen chat watches public YouTube links.",
       "notes_el": "Εικονίδια και σειρά ρυθμίσεων· ένα γρανάζι Eruda χωρίς σύγκρουση με το refresh· ο Zen βλέπει δημόσια YouTube links.",
       "date": "24/12/2026",
-      "status_en": "Open testing · in Play review",
-      "status_el": "Open testing · σε έλεγχο Play",
-      "next_en": "Goes live for testers after approval; production needs a separate OK.",
-      "next_el": "Live στους testers μετά την έγκριση· η production θέλει ξεχωριστό OK."
+      "status_en": "Open testing · live for testers · 100%",
+      "status_el": "Open testing · live στους testers · 100%",
+      "next_en": "Production promotion needs a separate OK; local 49 (Tor downloads) next for beta.",
+      "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενο για beta το local 49 (λήψεις μέσω Tor)."
     },
     {
       "key": "local",
