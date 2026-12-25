@@ -22,18 +22,18 @@
       "date": "24/12/2026",
       "status_en": "Open testing · live for testers · 100%",
       "status_el": "Open testing · live στους testers · 100%",
-      "next_en": "Production promotion needs a separate OK; local 55 is next for beta after its clean phone test.",
-      "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενο για beta το local 55 μετά το καθαρό test στο κινητό."
+      "next_en": "Production promotion needs a separate OK; 2.3.0 (57) is next for beta.",
+      "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενη για beta η 2.3.0 (57)."
     },
     {
       "key": "local",
-      "version": "2.2.1",
-      "code": 55,
-      "notes_en": "Tor and blob/data downloads fail closed; in-app PDF viewer with themed loading; cleanup, smaller APK; all texts translatable.",
-      "notes_el": "Λήψεις Tor και blob/data fail closed· PDF viewer μέσα στην εφαρμογή με themed φόρτωση· καθάρισμα, μικρότερο APK· όλα τα κείμενα μεταφράσιμα.",
+      "version": "2.3.0",
+      "code": 57,
+      "notes_en": "Tor and blob/data downloads fail closed; in-app PDF viewer with themed loading; public release map; cleanup, smaller APK.",
+      "notes_el": "Λήψεις Tor και blob/data fail closed· PDF viewer μέσα στην εφαρμογή με themed φόρτωση· δημόσιος χάρτης εκδόσεων· καθάρισμα, μικρότερο APK.",
       "date": "25/12/2026",
-      "status_en": "Local build · clean phone test passed",
-      "status_el": "Τοπικό build · καθαρό test στο κινητό",
+      "status_en": "Local build · awaiting final map check",
+      "status_el": "Τοπικό build · για τελικό έλεγχο χάρτη",
       "next_en": "Submit to open-testing beta on developer OK.",
       "next_el": "Υποβολή σε open-testing beta με OK του developer."
     }
