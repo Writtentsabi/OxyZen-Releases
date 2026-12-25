@@ -22,20 +22,20 @@
       "date": "24/12/2026",
       "status_en": "Open testing · live for testers · 100%",
       "status_el": "Open testing · live στους testers · 100%",
-      "next_en": "Production promotion needs a separate OK; 2.3.0 (57) is next for beta.",
-      "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενη για beta η 2.3.0 (57)."
+      "next_en": "Production promotion needs a separate OK; 2.3.0 is next for beta when ready.",
+      "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενη για beta η 2.3.0 όταν είναι έτοιμη."
     },
     {
       "key": "local",
       "version": "2.3.0",
-      "code": 57,
-      "notes_en": "Tor and blob/data downloads fail closed; in-app PDF viewer with themed loading; public release map; cleanup, smaller APK.",
-      "notes_el": "Λήψεις Tor και blob/data fail closed· PDF viewer μέσα στην εφαρμογή με themed φόρτωση· δημόσιος χάρτης εκδόσεων· καθάρισμα, μικρότερο APK.",
+      "code": 59,
+      "notes_en": "Tor and blob/data downloads fail closed; in-app PDF viewer with themed loading; public release map; cleanup, smaller APK. Code 58: project cleanup, unit tests + lint in CI. Code 59: cloud backup off, storage permissions capped at API 28.",
+      "notes_el": "Λήψεις Tor και blob/data fail closed· PDF viewer μέσα στην εφαρμογή με themed φόρτωση· δημόσιος χάρτης εκδόσεων· καθάρισμα, μικρότερο APK. Code 58: καθάρισμα project, unit tests + lint στο CI. Code 59: cloud backup κλειστό, storage permissions έως API 28.",
       "date": "25/12/2026",
-      "status_en": "Local build · awaiting final map check",
-      "status_el": "Τοπικό build · για τελικό έλεγχο χάρτη",
-      "next_en": "Submit to open-testing beta on developer OK.",
-      "next_el": "Υποβολή σε open-testing beta με OK του developer."
+      "status_en": "Local build · code 59, improvements in progress",
+      "status_el": "Τοπικό build · code 59, βελτιώσεις σε εξέλιξη",
+      "next_en": "Beta submission when the developer says ready.",
+      "next_el": "Υποβολή beta όταν ο developer πει έτοιμο."
     }
   ],
   "history": [
