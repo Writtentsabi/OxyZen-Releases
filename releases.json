@@ -28,12 +28,12 @@
     {
       "key": "local",
       "version": "2.3.0",
-      "code": 67,
-      "notes_en": "Tor and blob/data downloads fail closed; in-app PDF viewer with themed loading; public release map; cleanup, smaller APK. Code 58: project cleanup, unit tests + lint in CI. Code 59: cloud backup off, storage permissions capped at API 28. Code 60: glass menu tidied. Code 61: search-engine popup tidied. Code 62: BrowserStore unification. Code 63: shimmer fix. Code 64: tab switch/preview fixes. Code 65: PDF print/save fix. Code 66: PDF print serves document pages. Code 67: PDF save toast filename.",
-      "notes_el": "Λήψεις Tor και blob/data fail closed· PDF viewer μέσα στην εφαρμογή με themed φόρτωση· δημόσιος χάρτης εκδόσεων· καθάρισμα, μικρότερο APK. Code 58: καθάρισμα project, unit tests + lint στο CI. Code 59: cloud backup κλειστό, storage permissions έως API 28. Code 60: περιποίηση glass menu. Code 61: περιποίηση popup μηχανής αναζήτησης. Code 62: ενοποίηση BrowserStore. Code 63: διόρθωση shimmer. Code 64: διορθώσεις καρτελών/προεπισκόπησης. Code 65: διόρθωση εκτύπωσης/αποθήκευσης PDF. Code 66: εκτύπωση PDF με σελίδες εγγράφου. Code 67: όνομα αρχείου στο toast αποθήκευσης PDF.",
+      "code": 68,
+      "notes_en": "Tor and blob/data downloads fail closed; in-app PDF viewer with themed loading; public release map; cleanup, smaller APK. Code 58: project cleanup, unit tests + lint in CI. Code 59: cloud backup off, storage permissions capped at API 28. Code 60: glass menu tidied. Code 61: search-engine popup tidied. Code 62: BrowserStore unification. Code 63: shimmer fix. Code 64: tab switch/preview fixes. Code 65: PDF print/save fix. Code 66: PDF print serves document pages. Code 67: PDF save toast filename. Code 68: download manager + progress popup.",
+      "notes_el": "Λήψεις Tor και blob/data fail closed· PDF viewer μέσα στην εφαρμογή με themed φόρτωση· δημόσιος χάρτης εκδόσεων· καθάρισμα, μικρότερο APK. Code 58: καθάρισμα project, unit tests + lint στο CI. Code 59: cloud backup κλειστό, storage permissions έως API 28. Code 60: περιποίηση glass menu. Code 61: περιποίηση popup μηχανής αναζήτησης. Code 62: ενοποίηση BrowserStore. Code 63: διόρθωση shimmer. Code 64: διορθώσεις καρτελών/προεπισκόπησης. Code 65: διόρθωση εκτύπωσης/αποθήκευσης PDF. Code 66: εκτύπωση PDF με σελίδες εγγράφου. Code 67: όνομα αρχείου στο toast αποθήκευσης PDF. Code 68: διαχειριστής λήψεων + popup προόδου.",
       "date": "25/12/2026",
-      "status_en": "Local build · code 67, improvements in progress",
-      "status_el": "Τοπικό build · code 67, βελτιώσεις σε εξέλιξη",
+      "status_en": "Local build · code 68, improvements in progress",
+      "status_el": "Τοπικό build · code 68, βελτιώσεις σε εξέλιξη",
       "next_en": "Beta submission when the developer says ready.",
       "next_el": "Υποβολή beta όταν ο developer πει έτοιμο."
     }
