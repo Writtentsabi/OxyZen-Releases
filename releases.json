@@ -28,12 +28,12 @@
     {
       "key": "local",
       "version": "2.4.0",
-      "code": 85,
-      "notes_en": "One WebView per tab: no reload on switch, scroll/video/forms kept, up to 5 live tabs, older freeze and restore.",
-      "notes_el": "Ένα WebView ανά καρτέλα: χωρίς reload στην εναλλαγή, scroll/βίντεο/φόρμες μένουν, έως 5 ζωντανές, οι παλιές παγώνουν.",
+      "code": 86,
+      "notes_en": "One WebView per tab: no reload on switch, scroll/video/forms kept, up to 5 live tabs (3 on low-RAM), older freeze and restore. Code 86 audit patches: third-party cookies follow setting, memory-pressure freeze, bridge rate limits, new unit tests.",
+      "notes_el": "Ένα WebView ανά καρτέλα: χωρίς reload στην εναλλαγή, scroll/βίντεο/φόρμες μένουν, έως 5 ζωντανές (3 σε low-RAM), οι παλιές παγώνουν. Code 86 audit patches: third-party cookies από ρύθμιση, πάγωμα σε πίεση μνήμης, όρια bridges, νέα unit tests.",
       "date": "27/12/2026",
-      "status_en": "Local build · code 85",
-      "status_el": "Τοπικό build · code 85",
+      "status_en": "Local build · code 86",
+      "status_el": "Τοπικό build · code 86",
       "next_en": "Beta submission when the developer says ready.",
       "next_el": "Υποβολή beta όταν ο developer πει έτοιμο."
     }
