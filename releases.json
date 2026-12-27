@@ -22,15 +22,15 @@
       "date": "27/12/2026",
       "status_en": "Open testing · live",
       "status_el": "Ανοικτή δοκιμή · live",
-      "next_en": "Production promotion needs a separate OK; 2.8.0 (local) is queued for beta when ready.",
-      "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενη για beta η 2.8.0 (local) όταν είναι έτοιμη."
+      "next_en": "Production promotion needs a separate OK; 2.8.1 (local) is queued for beta when ready.",
+      "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενη για beta η 2.8.1 (local) όταν είναι έτοιμη."
     },
     {
       "key": "local",
-      "version": "2.8.0",
-      "code": 108,
-      "notes_en": "Final audit: lint errors fixed, Glide removed, pdf.js locales pruned, AGP 8.13.2.",
-      "notes_el": "Τελικό audit: lint errors διορθωμένα, Glide έξω, pdf.js locales κομμένα, AGP 8.13.2.",
+      "version": "2.8.1",
+      "code": 109,
+      "notes_en": "SPA address-bar fix (YouTube history navigation) on top of final audit: lint, Glide out, pdf.js prune, AGP 8.13.2.",
+      "notes_el": "Διόρθωση μπάρας σε SPA (πλοήγηση history YouTube) πάνω στο τελικό audit: lint, Glide έξω, pdf.js prune, AGP 8.13.2.",
       "date": "27/12/2026",
       "status_en": "Local · in development",
       "status_el": "Τοπικό · σε ανάπτυξη",
