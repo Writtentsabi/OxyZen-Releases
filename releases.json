@@ -40,6 +40,20 @@
   ],
   "history": [
     {
+      "version": "2.2.1",
+      "code": 48,
+      "notes_en": "Settings reorganised, one draggable Eruda gear, Zen watches YouTube links.",
+      "notes_el": "Ρυθμίσεις αναδιοργανωμένες, ένα γρανάζι Eruda, ο Zen βλέπει YouTube links.",
+      "date": "24/12/2026"
+    },
+    {
+      "version": "2.2.0",
+      "code": 36,
+      "notes_en": "Thumbnails fixed, in-app release map, manual debug report, ZenVault two-step login saving.",
+      "notes_el": "Διόρθωση μικρογραφιών, χάρτης εκδόσεων, χειροκίνητη αναφορά σφαλμάτων, ZenVault συνδέσεις δύο βημάτων.",
+      "date": "24/12/2026"
+    },
+    {
       "version": "2.1.8",
       "code": 34,
       "notes_en": "Release map, Gmail login capture fix.",
