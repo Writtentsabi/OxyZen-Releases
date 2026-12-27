@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "lanes": [
     {
       "key": "production",
@@ -22,16 +22,16 @@
       "date": "27/12/2026",
       "status_en": "Open testing · live",
       "status_el": "Ανοικτή δοκιμή · live",
-      "next_en": "2.9.2 (local) is queued for beta when ready.",
-      "next_el": "Επόμενη για beta η 2.9.2 (local) όταν είναι έτοιμη."
+      "next_en": "3.0.0 (local) is queued for beta when ready.",
+      "next_el": "Επόμενη για beta η 3.0.0 (local) όταν είναι έτοιμη."
     },
     {
       "key": "local",
-      "version": "2.9.2",
-      "code": 112,
-      "notes_en": "AGP 9 experiment: AGP 9.5.3 + Gradle 9.6.0, remaining low-severity lint warnings fixed; code 112 fixes AssistantActivity colorPrimary to AppCompat R.attr (all R.attr audited).",
-      "notes_el": "Πείραμα AGP 9: AGP 9.5.3 + Gradle 9.6.0, υπόλοιπα lint warnings χαμηλής σημασίας διορθωμένα· code 112 διορθώνει colorPrimary AssistantActivity σε AppCompat R.attr (έλεγχος όλων R.attr).",
-      "date": "27/12/2026",
+      "version": "3.0.0",
+      "code": 113,
+      "notes_en": "Audit fixes: weather/news via Zen server proxy (no API keys in APK), address-bar search URL-encoded on all bars, ~1.4 MB dead weight removed, lint CI gate.",
+      "notes_el": "Διορθώσεις audit: καιρός/ειδήσεις μέσω Zen server proxy (χωρίς API keys στο APK), αναζήτηση μπάρας URL-encoded παντού, ~1,4 MB νεκρό βάρος έξω, lint CI gate.",
+      "date": "28/12/2026",
       "status_en": "Local · in development",
       "status_el": "Τοπικό · σε ανάπτυξη",
       "next_en": "Beta submission when the developer says ready.",
