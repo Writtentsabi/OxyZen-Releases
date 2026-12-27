@@ -3,25 +3,25 @@
   "lanes": [
     {
       "key": "production",
-      "version": "2.2.0",
-      "code": 36,
-      "notes_en": "Live for everyone: debug report by email, built-in dev tools, thumbnail fixes, release map.",
-      "notes_el": "Διαθέσιμη σε όλους: αναφορά σφαλμάτων με email, εργαλεία προγραμματιστή, διορθώσεις μικρογραφιών, χάρτης εκδόσεων.",
-      "date": "24/12/2026",
-      "status_en": "Live on Play · 100%",
-      "status_el": "Live στο Play · 100%",
-      "next_en": "Next feature to be decided.",
-      "next_el": "Επόμενη λειτουργία προς απόφαση."
-    },
-    {
-      "key": "beta",
       "version": "2.3.0",
       "code": 84,
       "notes_en": "Tor/blob downloads, PDF viewer print/save, download manager live progress, whole UI release-map style, M3 Expressive.",
       "notes_el": "Λήψεις Tor/blob, PDF viewer εκτύπωση/αποθήκευση, διαχειριστής λήψεων ζωντανή πρόοδος, όλο UI σαν χάρτης, M3 Expressive.",
       "date": "27/12/2026",
-      "status_en": "Open testing · live for testers",
-      "status_el": "Ανοικτή δοκιμή · live στους testers",
+      "status_en": "Production · in review",
+      "status_el": "Παραγωγή · υπό εξέταση",
+      "next_en": "Next feature to be decided.",
+      "next_el": "Επόμενη λειτουργία προς απόφαση."
+    },
+    {
+      "key": "beta",
+      "version": "2.4.0",
+      "code": 97,
+      "notes_en": "One WebView per tab, tab groups, quick drag menus, bookmarks on redesigned start page, Zen refresh.",
+      "notes_el": "Ένα WebView ανά καρτέλα, ομάδες καρτελών, γρήγορα drag μενού, σελιδοδείκτες σε ανανεωμένη αρχική, ανανέωση Zen.",
+      "date": "27/12/2026",
+      "status_en": "Open testing · submitting",
+      "status_el": "Ανοικτή δοκιμή · υποβολή",
       "next_en": "Production promotion needs a separate OK; 2.3.0 is next for beta when ready.",
       "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενη για beta η 2.3.0 όταν είναι έτοιμη."
     },
