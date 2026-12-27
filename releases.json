@@ -8,8 +8,8 @@
       "notes_en": "Tor/blob downloads, PDF viewer print/save, download manager live progress, whole UI release-map style, M3 Expressive.",
       "notes_el": "Λήψεις Tor/blob, PDF viewer εκτύπωση/αποθήκευση, διαχειριστής λήψεων ζωντανή πρόοδος, όλο UI σαν χάρτης, M3 Expressive.",
       "date": "27/12/2026",
-      "status_en": "Production · in review",
-      "status_el": "Παραγωγή · υπό εξέταση",
+      "status_en": "Production · live",
+      "status_el": "Παραγωγή · live",
       "next_en": "Next feature to be decided.",
       "next_el": "Επόμενη λειτουργία προς απόφαση."
     },
@@ -20,10 +20,10 @@
       "notes_en": "One WebView per tab, tab groups, quick drag menus, bookmarks on redesigned start page, Zen refresh.",
       "notes_el": "Ένα WebView ανά καρτέλα, ομάδες καρτελών, γρήγορα drag μενού, σελιδοδείκτες σε ανανεωμένη αρχική, ανανέωση Zen.",
       "date": "27/12/2026",
-      "status_en": "Open testing · in review",
-      "status_el": "Ανοικτή δοκιμή · υπό εξέταση",
-      "next_en": "Production promotion needs a separate OK; 2.3.0 is next for beta when ready.",
-      "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενη για beta η 2.3.0 όταν είναι έτοιμη."
+      "status_en": "Open testing · live",
+      "status_el": "Ανοικτή δοκιμή · live",
+      "next_en": "Production promotion needs a separate OK; 2.8.0 (local) is queued for beta when ready.",
+      "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενη για beta η 2.8.0 (local) όταν είναι έτοιμη."
     },
     {
       "key": "local",
