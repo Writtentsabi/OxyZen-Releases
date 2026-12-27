@@ -3,27 +3,27 @@
   "lanes": [
     {
       "key": "production",
-      "version": "2.3.0",
-      "code": 84,
-      "notes_en": "Tor/blob downloads, PDF viewer print/save, download manager live progress, whole UI release-map style, M3 Expressive.",
-      "notes_el": "Λήψεις Tor/blob, PDF viewer εκτύπωση/αποθήκευση, διαχειριστής λήψεων ζωντανή πρόοδος, όλο UI σαν χάρτης, M3 Expressive.",
-      "date": "27/12/2026",
-      "status_en": "Production · live",
-      "status_el": "Παραγωγή · live",
-      "next_en": "Next feature to be decided.",
-      "next_el": "Επόμενη λειτουργία προς απόφαση."
-    },
-    {
-      "key": "beta",
       "version": "2.4.0",
       "code": 97,
       "notes_en": "One WebView per tab, tab groups, quick drag menus, bookmarks on redesigned start page, Zen refresh.",
       "notes_el": "Ένα WebView ανά καρτέλα, ομάδες καρτελών, γρήγορα drag μενού, σελιδοδείκτες σε ανανεωμένη αρχική, ανανέωση Zen.",
       "date": "27/12/2026",
-      "status_en": "Open testing · live",
-      "status_el": "Ανοικτή δοκιμή · live",
-      "next_en": "Production promotion needs a separate OK; 2.9.2 (local) is queued for beta when ready.",
-      "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενη για beta η 2.9.2 (local) όταν είναι έτοιμη."
+      "status_en": "Production · in review",
+      "status_el": "Παραγωγή · υπό εξέταση",
+      "next_en": "Goes live to everyone after Play review approval.",
+      "next_el": "Βγαίνει σε όλους μετά την έγκριση ελέγχου Play."
+    },
+    {
+      "key": "beta",
+      "version": "2.5.0",
+      "code": 104,
+      "notes_en": "Autoplay media setting, grab-anywhere tab grouping, all popups in Zen Agent style, audit fixes.",
+      "notes_el": "Ρύθμιση autoplay πολυμέσων, ομαδοποίηση καρτελών πιάνοντας από οπουδήποτε, όλα τα popups σε στυλ Zen Agent, διορθώσεις audit.",
+      "date": "27/12/2026",
+      "status_en": "Open testing · in review",
+      "status_el": "Ανοικτή δοκιμή · υπό εξέταση",
+      "next_en": "Goes live to testers after Play review approval; 2.9.2 (local) is queued for beta when ready.",
+      "next_el": "Βγαίνει στους δοκιμαστές μετά την έγκριση ελέγχου Play· επόμενη για beta η 2.9.2 (local) όταν είναι έτοιμη."
     },
     {
       "key": "local",
@@ -39,6 +39,13 @@
     }
   ],
   "history": [
+    {
+      "version": "2.3.0",
+      "code": 84,
+      "notes_en": "Tor/blob downloads, PDF viewer print/save, download manager live progress, whole UI release-map style, M3 Expressive.",
+      "notes_el": "Λήψεις Tor/blob, PDF viewer εκτύπωση/αποθήκευση, διαχειριστής λήψεων ζωντανή πρόοδος, όλο UI σαν χάρτης, M3 Expressive.",
+      "date": "27/12/2026"
+    },
     {
       "version": "2.2.1",
       "code": 48,
