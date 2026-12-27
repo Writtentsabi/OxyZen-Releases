@@ -22,15 +22,15 @@
       "date": "27/12/2026",
       "status_en": "Open testing · live",
       "status_el": "Ανοικτή δοκιμή · live",
-      "next_en": "3.0.0 (local) is queued for beta when ready.",
-      "next_el": "Επόμενη για beta η 3.0.0 (local) όταν είναι έτοιμη."
+      "next_en": "Production promotion needs a separate OK; 3.0.1 (local) is queued for beta when ready.",
+      "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενη για beta η 3.0.1 (local) όταν είναι έτοιμη."
     },
     {
       "key": "local",
-      "version": "3.0.0",
-      "code": 113,
-      "notes_en": "Audit fixes: weather/news via Zen server proxy (no API keys in APK), address-bar search URL-encoded on all bars, ~1.4 MB dead weight removed, lint CI gate.",
-      "notes_el": "Διορθώσεις audit: καιρός/ειδήσεις μέσω Zen server proxy (χωρίς API keys στο APK), αναζήτηση μπάρας URL-encoded παντού, ~1,4 MB νεκρό βάρος έξω, lint CI gate.",
+      "version": "3.0.1",
+      "code": 114,
+      "notes_en": "Lint gate fixes: receiver flags, RecyclerView positions, vector paths, RTL; local lint 0 errors.",
+      "notes_el": "Διορθώσεις lint gate: receiver flags, θέσεις RecyclerView, vector paths, RTL· τοπικό lint 0 errors.",
       "date": "28/12/2026",
       "status_en": "Local · in development",
       "status_el": "Τοπικό · σε ανάπτυξη",
