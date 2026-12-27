@@ -28,9 +28,9 @@
     {
       "key": "local",
       "version": "2.5.0",
-      "code": 102,
-      "notes_en": "Autoplay setting, DebugLog, WebViewFactory, themed tab-group dialogs, light contrast, tab drag in same long-press.",
-      "notes_el": "Ρύθμιση autoplay, DebugLog, WebViewFactory, διάλογοι ομάδων στο θέμα, light αντίθεση, drag καρτέλας στο ίδιο long-press.",
+      "code": 103,
+      "notes_en": "Autoplay setting, DebugLog, WebViewFactory, themed tab-group dialogs, light contrast, tab drag in same long-press, autoplay Handjet font fix.",
+      "notes_el": "Ρύθμιση autoplay, DebugLog, WebViewFactory, διάλογοι ομάδων στο θέμα, light αντίθεση, drag καρτέλας στο ίδιο long-press, διόρθωση Handjet autoplay.",
       "date": "27/12/2026",
       "status_en": "Local · in development",
       "status_el": "Τοπικό · σε ανάπτυξη",
