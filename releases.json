@@ -28,9 +28,9 @@
     {
       "key": "local",
       "version": "2.5.0",
-      "code": 103,
-      "notes_en": "Autoplay setting, DebugLog, WebViewFactory, themed tab-group dialogs, light contrast, tab drag in same long-press, autoplay Handjet font fix.",
-      "notes_el": "Ρύθμιση autoplay, DebugLog, WebViewFactory, διάλογοι ομάδων στο θέμα, light αντίθεση, drag καρτέλας στο ίδιο long-press, διόρθωση Handjet autoplay.",
+      "code": 104,
+      "notes_en": "All popups in Zen Agent style, autoplay setting, tab-group drag anywhere.",
+      "notes_el": "Όλα popups στυλ Zen Agent, ρύθμιση autoplay, drag ομάδας οπουδήποτε.",
       "date": "27/12/2026",
       "status_en": "Local · in development",
       "status_el": "Τοπικό · σε ανάπτυξη",
