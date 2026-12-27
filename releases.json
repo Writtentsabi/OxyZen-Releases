@@ -20,8 +20,8 @@
       "notes_en": "One WebView per tab, tab groups, quick drag menus, bookmarks on redesigned start page, Zen refresh.",
       "notes_el": "Ένα WebView ανά καρτέλα, ομάδες καρτελών, γρήγορα drag μενού, σελιδοδείκτες σε ανανεωμένη αρχική, ανανέωση Zen.",
       "date": "27/12/2026",
-      "status_en": "Open testing · submitting",
-      "status_el": "Ανοικτή δοκιμή · υποβολή",
+      "status_en": "Open testing · in review",
+      "status_el": "Ανοικτή δοκιμή · υπό εξέταση",
       "next_en": "Production promotion needs a separate OK; 2.3.0 is next for beta when ready.",
       "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενη για beta η 2.3.0 όταν είναι έτοιμη."
     },
