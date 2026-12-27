@@ -8,10 +8,10 @@
       "notes_en": "One WebView per tab, tab groups, quick drag menus, bookmarks on redesigned start page, Zen refresh.",
       "notes_el": "Ένα WebView ανά καρτέλα, ομάδες καρτελών, γρήγορα drag μενού, σελιδοδείκτες σε ανανεωμένη αρχική, ανανέωση Zen.",
       "date": "27/12/2026",
-      "status_en": "Production · in review",
-      "status_el": "Παραγωγή · υπό εξέταση",
-      "next_en": "Goes live to everyone after Play review approval.",
-      "next_el": "Βγαίνει σε όλους μετά την έγκριση ελέγχου Play."
+      "status_en": "Production · live",
+      "status_el": "Παραγωγή · live",
+      "next_en": "Next production promotion needs a separate OK.",
+      "next_el": "Η επόμενη προώθηση σε production θέλει ξεχωριστό OK."
     },
     {
       "key": "beta",
@@ -20,10 +20,10 @@
       "notes_en": "Autoplay media setting, grab-anywhere tab grouping, all popups in Zen Agent style, audit fixes.",
       "notes_el": "Ρύθμιση autoplay πολυμέσων, ομαδοποίηση καρτελών πιάνοντας από οπουδήποτε, όλα τα popups σε στυλ Zen Agent, διορθώσεις audit.",
       "date": "27/12/2026",
-      "status_en": "Open testing · in review",
-      "status_el": "Ανοικτή δοκιμή · υπό εξέταση",
-      "next_en": "Goes live to testers after Play review approval; 2.9.2 (local) is queued for beta when ready.",
-      "next_el": "Βγαίνει στους δοκιμαστές μετά την έγκριση ελέγχου Play· επόμενη για beta η 2.9.2 (local) όταν είναι έτοιμη."
+      "status_en": "Open testing · live",
+      "status_el": "Ανοικτή δοκιμή · live",
+      "next_en": "2.9.2 (local) is queued for beta when ready.",
+      "next_el": "Επόμενη για beta η 2.9.2 (local) όταν είναι έτοιμη."
     },
     {
       "key": "local",
