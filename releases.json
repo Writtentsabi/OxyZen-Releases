@@ -27,13 +27,13 @@
     },
     {
       "key": "local",
-      "version": "2.4.0",
-      "code": 98,
-      "notes_en": "One WebView per tab: no reload on switch, scroll/video/forms kept, up to 5 live tabs (3 on low-RAM), older freeze and restore. Code 86 audit patches: third-party cookies follow setting, memory-pressure freeze, bridge rate limits, new unit tests. Code 87: fast tabs (address swipe, double-tap, menu New tab). Code 88: long-press tab quick menu with drag-hover release-to-switch, cards/titles setting. Code 89: tab toast removed. Code 90: long-press gear drag-hover menu. Code 91: tab groups (long-press/drag favicon, headers, collapse, domain suggestion). Code 92: bookmarks on start page. Code 93: Zen page refreshed in release-map style. Code 94: French strings build fix. Code 95: Zen empty-state/bubble/emotion-tag/token fixes. Start search uses your search-engine setting. Code 98: grab tab anywhere (long-press+drag) to group.",
-      "notes_el": "Ένα WebView ανά καρτέλα: χωρίς reload στην εναλλαγή, scroll/βίντεο/φόρμες μένουν, έως 5 ζωντανές (3 σε low-RAM), οι παλιές παγώνουν. Code 86 audit patches: third-party cookies από ρύθμιση, πάγωμα σε πίεση μνήμης, όρια bridges, νέα unit tests. Code 87: γρήγορες καρτέλες (swipe διεύθυνσης, double-tap, Νέα καρτέλα στο menu). Code 88: long-press γρήγορο μενού καρτελών, drag-hover και άφημα για αλλαγή, ρύθμιση κάρτες/τίτλοι. Code 89: έφυγε toast καρτέλας. Code 90: long-press μενού γραναζιού drag-hover. Code 91: ομάδες καρτελών (long-press/σύρσιμο favicon, επικεφαλίδες, σύμπτυξη, πρόταση domain). Code 92: σελιδοδείκτες στην αρχική. Code 93: σελίδα Zen ανανεωμένη σε στυλ χάρτη. Code 94: διόρθωση build γαλλικών κειμένων. Code 95: διορθώσεις Zen κενής κατάστασης/φούσκας/emotion tags/tokens. Αναζήτηση αρχικής με τη μηχανή της ρύθμισης. Code 98: πιάσε καρτέλα από οπουδήποτε (long-press+σύρσιμο) για ομάδα.",
+      "version": "2.5.0",
+      "code": 99,
+      "notes_en": "Autoplay setting, DebugLog second pass, WebViewFactory extraction.",
+      "notes_el": "Ρύθμιση autoplay, DebugLog δεύτερο πέρασμα, WebViewFactory.",
       "date": "27/12/2026",
-      "status_en": "Local build · code 98",
-      "status_el": "Τοπικό build · code 98",
+      "status_en": "Local · in development",
+      "status_el": "Τοπικό · σε ανάπτυξη",
       "next_en": "Beta submission when the developer says ready.",
       "next_el": "Υποβολή beta όταν ο developer πει έτοιμο."
     }
