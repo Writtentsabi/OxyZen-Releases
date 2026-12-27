@@ -22,15 +22,15 @@
       "date": "27/12/2026",
       "status_en": "Open testing · live",
       "status_el": "Ανοικτή δοκιμή · live",
-      "next_en": "Production promotion needs a separate OK; 3.0.2 (local) is queued for beta when ready.",
-      "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενη για beta η 3.0.2 (local) όταν είναι έτοιμη."
+      "next_en": "Production promotion needs a separate OK; 3.0.3 (local) is queued for beta when ready.",
+      "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενη για beta η 3.0.3 (local) όταν είναι έτοιμη."
     },
     {
       "key": "local",
-      "version": "3.0.2",
-      "code": 115,
-      "notes_en": "Manifest classes fully qualified, package attribute removed (MissingClass lint fix); includes 3.0.1 lint gate fixes.",
-      "notes_el": "Κλάσεις manifest πλήρως qualified, package attribute έξω (διόρθωση MissingClass lint)· περιλαμβάνει διορθώσεις lint gate 3.0.1.",
+      "version": "3.0.3",
+      "code": 116,
+      "notes_en": "CI lint MissingClass library false positives fixed (explicit CardView/CoordinatorLayout deps, lint after assemble, documented warning); includes 3.0.2 manifest fix.",
+      "notes_el": "Διόρθωση ψευδών MissingClass CI lint σε βιβλιοθήκες (ρητές εξαρτήσεις CardView/CoordinatorLayout, lint μετά assemble, τεκμηριωμένο warning)· περιλαμβάνει διόρθωση manifest 3.0.2.",
       "date": "28/12/2026",
       "status_en": "Local · in development",
       "status_el": "Τοπικό · σε ανάπτυξη",
