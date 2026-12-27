@@ -28,9 +28,9 @@
     {
       "key": "local",
       "version": "2.5.0",
-      "code": 104,
-      "notes_en": "All popups in Zen Agent style, autoplay setting, tab-group drag anywhere.",
-      "notes_el": "Όλα popups στυλ Zen Agent, ρύθμιση autoplay, drag ομάδας οπουδήποτε.",
+      "code": 105,
+      "notes_en": "All popups in Zen Agent style, group menu/swatches/title-font fixes, autoplay setting, tab-group drag anywhere.",
+      "notes_el": "Όλα popups στυλ Zen Agent, διορθώσεις μενού ομάδας/swatches/font τίτλων, ρύθμιση autoplay, drag ομάδας οπουδήποτε.",
       "date": "27/12/2026",
       "status_en": "Local · in development",
       "status_el": "Τοπικό · σε ανάπτυξη",
