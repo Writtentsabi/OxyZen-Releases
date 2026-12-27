@@ -22,15 +22,15 @@
       "date": "27/12/2026",
       "status_en": "Open testing · live",
       "status_el": "Ανοικτή δοκιμή · live",
-      "next_en": "Production promotion needs a separate OK; 2.9.0 (local) is queued for beta when ready.",
-      "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενη για beta η 2.9.0 (local) όταν είναι έτοιμη."
+      "next_en": "Production promotion needs a separate OK; 2.9.1 (local) is queued for beta when ready.",
+      "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενη για beta η 2.9.1 (local) όταν είναι έτοιμη."
     },
     {
       "key": "local",
-      "version": "2.9.0",
-      "code": 110,
-      "notes_en": "AGP 9 experiment: AGP 9.5.3 + Gradle 9.6.0, remaining low-severity lint warnings fixed.",
-      "notes_el": "Πείραμα AGP 9: AGP 9.5.3 + Gradle 9.6.0, υπόλοιπα lint warnings χαμηλής σημασίας διορθωμένα.",
+      "version": "2.9.1",
+      "code": 111,
+      "notes_en": "AGP 9 experiment: AGP 9.5.3 + Gradle 9.6.0, remaining low-severity lint warnings fixed; code 111 fixes Material R.attr compile in Bookmarks/Assistant.",
+      "notes_el": "Πείραμα AGP 9: AGP 9.5.3 + Gradle 9.6.0, υπόλοιπα lint warnings χαμηλής σημασίας διορθωμένα· code 111 διορθώνει Material R.attr compile σε Bookmarks/Assistant.",
       "date": "27/12/2026",
       "status_en": "Local · in development",
       "status_el": "Τοπικό · σε ανάπτυξη",
