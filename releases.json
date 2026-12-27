@@ -28,9 +28,9 @@
     {
       "key": "local",
       "version": "2.5.0",
-      "code": 99,
-      "notes_en": "Autoplay setting, DebugLog second pass, WebViewFactory extraction.",
-      "notes_el": "Ρύθμιση autoplay, DebugLog δεύτερο πέρασμα, WebViewFactory.",
+      "code": 100,
+      "notes_en": "Autoplay setting, DebugLog, WebViewFactory, themed tab-group dialogs, light contrast.",
+      "notes_el": "Ρύθμιση autoplay, DebugLog, WebViewFactory, διάλογοι ομάδων στο θέμα, light αντίθεση.",
       "date": "27/12/2026",
       "status_en": "Local · in development",
       "status_el": "Τοπικό · σε ανάπτυξη",
