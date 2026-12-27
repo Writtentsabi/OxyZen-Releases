@@ -28,7 +28,7 @@
     {
       "key": "local",
       "version": "2.5.0",
-      "code": 100,
+      "code": 101,
       "notes_en": "Autoplay setting, DebugLog, WebViewFactory, themed tab-group dialogs, light contrast.",
       "notes_el": "Ρύθμιση autoplay, DebugLog, WebViewFactory, διάλογοι ομάδων στο θέμα, light αντίθεση.",
       "date": "27/12/2026",
