@@ -22,15 +22,15 @@
       "date": "27/12/2026",
       "status_en": "Open testing · live",
       "status_el": "Ανοικτή δοκιμή · live",
-      "next_en": "Production promotion needs a separate OK; 3.0.5 (local) is queued for beta when ready.",
-      "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενη για beta η 3.0.5 (local) όταν είναι έτοιμη."
+      "next_en": "Production promotion needs a separate OK; 3.0.6 (local) is queued for beta when ready.",
+      "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενη για beta η 3.0.6 (local) όταν είναι έτοιμη."
     },
     {
       "key": "local",
-      "version": "3.0.5",
-      "code": 118,
-      "notes_en": "CI lint gate with proper baseline: 58 known AGP9 MissingClass false positives baselined, no blanket downgrade; includes 3.0.0 audit fixes.",
-      "notes_el": "CI lint gate με σωστό baseline: 58 γνωστά ψευδή MissingClass AGP9 στο baseline, χωρίς γενική υποβάθμιση· περιλαμβάνει audit fixes 3.0.0.",
+      "version": "3.0.6",
+      "code": 119,
+      "notes_en": "CI lint gate with exact generated-format baseline for 58 AGP9 MissingClass false positives; includes 3.0.0 audit fixes.",
+      "notes_el": "CI lint gate με baseline ακριβούς generated μορφής για 58 ψευδή MissingClass AGP9· περιλαμβάνει audit fixes 3.0.0.",
       "date": "28/12/2026",
       "status_en": "Local · in development",
       "status_el": "Τοπικό · σε ανάπτυξη",
