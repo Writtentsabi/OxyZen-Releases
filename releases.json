@@ -22,26 +22,26 @@
       "date": "27/12/2026",
       "status_en": "Open testing · live",
       "status_el": "Ανοικτή δοκιμή · live",
-      "next_en": "Production promotion needs a separate OK; 3.2.0 (prerelease) is queued for beta when ready.",
-      "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενη για beta η 3.2.0 (prerelease) όταν είναι έτοιμη."
+      "next_en": "Production promotion needs a separate OK; 3.2.1 (prerelease) is queued for beta when ready.",
+      "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενη για beta η 3.2.1 (prerelease) όταν είναι έτοιμη."
     },
     {
       "key": "prerelease",
-      "version": "3.2.0",
-      "code": 128,
-      "notes_en": "Latest GitHub build, before beta. Picture-in-picture for page video. Public APK download from OxyZen-Releases.",
-      "notes_el": "Τελευταίο GitHub build, πριν τη beta. Picture-in-picture για βίντεο σελίδας. Δημόσια λήψη APK από το OxyZen-Releases.",
+      "version": "3.2.1",
+      "code": 129,
+      "notes_en": "Latest GitHub build, before beta. Picture-in-picture for page video. Public APK download from OxyZen-Releases. Code 129 fixes the French PiP string that broke the code 128 build.",
+      "notes_el": "Τελευταίο GitHub build, πριν τη beta. Picture-in-picture για βίντεο σελίδας. Δημόσια λήψη APK από το OxyZen-Releases. Το code 129 διορθώνει το γαλλικό κείμενο PiP που έσπαγε το build του code 128.",
       "date": "28/12/2026",
       "status_en": "GitHub prerelease · public download",
       "status_el": "GitHub prerelease · δημόσια λήψη",
       "next_en": "Beta submission after a clean test and a separate OK.",
       "next_el": "Υποβολή beta μετά από καθαρό τεστ και ξεχωριστό OK.",
-      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/tag/build-3.2.0-128"
+      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/tag/build-3.2.1-129"
     },
     {
       "key": "local",
-      "version": "3.2.0",
-      "code": 128,
+      "version": "3.2.1",
+      "code": 129,
       "notes_en": "Picture-in-picture for page video: Home shrinks to PiP while playing, gear-menu entry in all bars, 29 languages.",
       "notes_el": "Picture-in-picture για βίντεο σελίδας: Home μικραίνει σε PiP όσο παίζει, επιλογή στο μενού γραναζιού σε όλες τις μπάρες, 29 γλώσσες.",
       "date": "28/12/2026",
