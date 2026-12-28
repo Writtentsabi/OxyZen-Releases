@@ -22,15 +22,27 @@
       "date": "27/12/2026",
       "status_en": "Open testing · live",
       "status_el": "Ανοικτή δοκιμή · live",
-      "next_en": "Production promotion needs a separate OK; 3.0.12 (local) is queued for beta when ready.",
-      "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενη για beta η 3.0.12 (local) όταν είναι έτοιμη."
+      "next_en": "Production promotion needs a separate OK; 3.1.0 (prerelease) is queued for beta when ready.",
+      "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενη για beta η 3.1.0 (prerelease) όταν είναι έτοιμη."
+    },
+    {
+      "key": "prerelease",
+      "version": "3.1.0",
+      "code": 126,
+      "notes_en": "Latest GitHub build, before beta. Release map Pre-release section added.",
+      "notes_el": "Τελευταίο GitHub build, πριν τη beta. Προστέθηκε section Pre-release στον χάρτη εκδόσεων.",
+      "date": "28/12/2026",
+      "status_en": "GitHub prerelease",
+      "status_el": "GitHub prerelease",
+      "next_en": "Beta submission after a clean test and a separate OK.",
+      "next_el": "Υποβολή beta μετά από καθαρό τεστ και ξεχωριστό OK."
     },
     {
       "key": "local",
-      "version": "3.0.12",
-      "code": 125,
-      "notes_en": "Remaining text audit: location popup, descriptions, generic errors, all 29 languages.",
-      "notes_el": "Υπόλοιπα audit κειμένων: popup τοποθεσίας, περιγραφές, γενικά σφάλματα, 29 γλώσσες.",
+      "version": "3.1.0",
+      "code": 126,
+      "notes_en": "Release map Pre-release section for the latest GitHub build, in all 29 languages.",
+      "notes_el": "Section Pre-release στον χάρτη εκδόσεων για το τελευταίο GitHub build, σε 29 γλώσσες.",
       "date": "28/12/2026",
       "status_en": "Local · in development",
       "status_el": "Τοπικό · σε ανάπτυξη",
