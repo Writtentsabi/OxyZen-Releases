@@ -22,15 +22,15 @@
       "date": "27/12/2026",
       "status_en": "Open testing · live",
       "status_el": "Ανοικτή δοκιμή · live",
-      "next_en": "Production promotion needs a separate OK; 3.0.3 (local) is queued for beta when ready.",
-      "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενη για beta η 3.0.3 (local) όταν είναι έτοιμη."
+      "next_en": "Production promotion needs a separate OK; 3.0.4 (local) is queued for beta when ready.",
+      "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενη για beta η 3.0.4 (local) όταν είναι έτοιμη."
     },
     {
       "key": "local",
-      "version": "3.0.3",
-      "code": 116,
-      "notes_en": "CI lint MissingClass library false positives fixed (explicit CardView/CoordinatorLayout deps, lint after assemble, documented warning); includes 3.0.2 manifest fix.",
-      "notes_el": "Διόρθωση ψευδών MissingClass CI lint σε βιβλιοθήκες (ρητές εξαρτήσεις CardView/CoordinatorLayout, lint μετά assemble, τεκμηριωμένο warning)· περιλαμβάνει διόρθωση manifest 3.0.2.",
+      "version": "3.0.4",
+      "code": 117,
+      "notes_en": "CI lint MissingClass library false positives suppressed at exact layout/manifest sites + Gradle DSL warning; includes 3.0.0 audit fixes.",
+      "notes_el": "Ψευδή MissingClass CI lint σε βιβλιοθήκες κατασταλμένα στα ακριβή σημεία layout/manifest + Gradle DSL warning· περιλαμβάνει audit fixes 3.0.0.",
       "date": "28/12/2026",
       "status_en": "Local · in development",
       "status_el": "Τοπικό · σε ανάπτυξη",
