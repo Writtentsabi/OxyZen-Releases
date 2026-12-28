@@ -22,15 +22,15 @@
       "date": "27/12/2026",
       "status_en": "Open testing · live",
       "status_el": "Ανοικτή δοκιμή · live",
-      "next_en": "Production promotion needs a separate OK; 3.0.10 (local) is queued for beta when ready.",
-      "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενη για beta η 3.0.10 (local) όταν είναι έτοιμη."
+      "next_en": "Production promotion needs a separate OK; 3.0.11 (local) is queued for beta when ready.",
+      "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενη για beta η 3.0.11 (local) όταν είναι έτοιμη."
     },
     {
       "key": "local",
-      "version": "3.0.10",
-      "code": 123,
-      "notes_en": "Audit leftovers: printStackTrace to DebugLog, mixed content blocked on HTTPS, Tor scope line in settings (29 languages).",
-      "notes_el": "Υπόλοιπα audit: printStackTrace σε DebugLog, mixed content μπλοκαρισμένο σε HTTPS, γραμμή εύρους Tor στις ρυθμίσεις (29 γλώσσες).",
+      "version": "3.0.11",
+      "code": 124,
+      "notes_en": "Full i18n pass (29 languages), shrinker keep for dynamic strings/icons, title font rule everywhere.",
+      "notes_el": "Πλήρες i18n (29 γλώσσες), keep shrinker για dynamic strings/εικονίδια, κανόνας γραμματοσειράς τίτλων παντού.",
       "date": "28/12/2026",
       "status_en": "Local · in development",
       "status_el": "Τοπικό · σε ανάπτυξη",
