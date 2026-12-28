@@ -3,27 +3,27 @@
   "lanes": [
     {
       "key": "production",
-      "version": "2.4.0",
-      "code": 97,
-      "notes_en": "One WebView per tab, tab groups, quick drag menus, bookmarks on redesigned start page, Zen refresh.",
-      "notes_el": "Ένα WebView ανά καρτέλα, ομάδες καρτελών, γρήγορα drag μενού, σελιδοδείκτες σε ανανεωμένη αρχική, ανανέωση Zen.",
-      "date": "27/12/2026",
-      "status_en": "Production · live",
-      "status_el": "Παραγωγή · live",
-      "next_en": "Next production promotion needs a separate OK.",
-      "next_el": "Η επόμενη προώθηση σε production θέλει ξεχωριστό OK."
-    },
-    {
-      "key": "beta",
       "version": "2.5.0",
       "code": 104,
       "notes_en": "Autoplay media setting, grab-anywhere tab grouping, all popups in Zen Agent style, audit fixes.",
       "notes_el": "Ρύθμιση autoplay πολυμέσων, ομαδοποίηση καρτελών πιάνοντας από οπουδήποτε, όλα τα popups σε στυλ Zen Agent, διορθώσεις audit.",
-      "date": "27/12/2026",
-      "status_en": "Open testing · live",
-      "status_el": "Ανοικτή δοκιμή · live",
-      "next_en": "Production promotion needs a separate OK; 3.2.8 (prerelease) is queued for beta when ready.",
-      "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενη για beta η 3.2.8 (prerelease) όταν είναι έτοιμη."
+      "date": "28/12/2026",
+      "status_en": "Production · in review",
+      "status_el": "Παραγωγή · σε έλεγχο",
+      "next_en": "Goes live after Play review approval.",
+      "next_el": "Βγαίνει live μετά την έγκριση του ελέγχου Play."
+    },
+    {
+      "key": "beta",
+      "version": "2.6.0",
+      "code": 106,
+      "notes_en": "Zen Agent full browser control: tabs, groups, bookmarks, downloads, settings, Tor/DNS and PDF actions, with confirmation for destructive actions and never any passwords.",
+      "notes_el": "Πλήρης έλεγχος browser από Zen Agent: καρτέλες, ομάδες, σελιδοδείκτες, λήψεις, ρυθμίσεις, Tor/DNS και ενέργειες PDF, με επιβεβαίωση για καταστροφικές ενέργειες και ποτέ κωδικούς.",
+      "date": "28/12/2026",
+      "status_en": "Open testing · in review",
+      "status_el": "Ανοικτή δοκιμή · σε έλεγχο",
+      "next_en": "Goes live to testers after Play review approval; 3.2.8 (prerelease) is queued for beta after a clean test and a separate OK.",
+      "next_el": "Βγαίνει live στους testers μετά την έγκριση του ελέγχου Play· επόμενη για beta η 3.2.8 (prerelease) μετά από καθαρό τεστ και ξεχωριστό OK."
     },
     {
       "key": "prerelease",
@@ -52,6 +52,13 @@
     }
   ],
   "history": [
+    {
+      "version": "2.4.0",
+      "code": 97,
+      "notes_en": "One WebView per tab, tab groups, quick drag menus, bookmarks on redesigned start page, Zen refresh.",
+      "notes_el": "Ένα WebView ανά καρτέλα, ομάδες καρτελών, γρήγορα drag μενού, σελιδοδείκτες σε ανανεωμένη αρχική, ανανέωση Zen.",
+      "date": "27/12/2026"
+    },
     {
       "version": "2.3.0",
       "code": 84,
