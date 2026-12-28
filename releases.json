@@ -22,13 +22,13 @@
       "date": "27/12/2026",
       "status_en": "Open testing · live",
       "status_el": "Ανοικτή δοκιμή · live",
-      "next_en": "Production promotion needs a separate OK; 3.2.2 (prerelease) is queued for beta when ready.",
-      "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενη για beta η 3.2.2 (prerelease) όταν είναι έτοιμη."
+      "next_en": "Production promotion needs a separate OK; 3.2.3 (prerelease) is queued for beta when ready.",
+      "next_el": "Η προώθηση σε production θέλει ξεχωριστό OK· επόμενη για beta η 3.2.3 (prerelease) όταν είναι έτοιμη."
     },
     {
       "key": "prerelease",
-      "version": "3.2.2",
-      "code": 130,
+      "version": "3.2.3",
+      "code": 131,
       "notes_en": "Latest GitHub build, before beta. Picture-in-picture for page video, cropped to the video even when it is not fullscreen. Public APK download from OxyZen-Releases.",
       "notes_el": "Τελευταίο GitHub build, πριν τη beta. Picture-in-picture για βίντεο σελίδας, κομμένο στο βίντεο ακόμη κι όταν δεν είναι fullscreen. Δημόσια λήψη APK από το OxyZen-Releases.",
       "date": "28/12/2026",
@@ -36,12 +36,12 @@
       "status_el": "GitHub prerelease · δημόσια λήψη",
       "next_en": "Beta submission after a clean test and a separate OK.",
       "next_el": "Υποβολή beta μετά από καθαρό τεστ και ξεχωριστό OK.",
-      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/tag/build-3.2.2-130"
+      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/tag/build-3.2.3-131"
     },
     {
       "key": "local",
-      "version": "3.2.2",
-      "code": 130,
+      "version": "3.2.3",
+      "code": 131,
       "notes_en": "Picture-in-picture cropped to the video itself (non-fullscreen fixed): pinned video fills the PiP window, source-rect hint, restored on return.",
       "notes_el": "Picture-in-picture κομμένο στο ίδιο το βίντεο (διόρθωση μη-fullscreen): το καρφωμένο βίντεο γεμίζει το παράθυρο PiP, source-rect hint, επαναφορά στην επιστροφή.",
       "date": "28/12/2026",
