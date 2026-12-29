@@ -1,133 +1,133 @@
 {
-  "updated": "2026-12-28",
-  "lanes": [
-    {
-      "key": "production",
-      "version": "2.5.0",
-      "code": 104,
-      "notes_en": "Autoplay media setting, grab-anywhere tab grouping, all popups in Zen Agent style, audit fixes.",
-      "notes_el": "Ρύθμιση autoplay πολυμέσων, ομαδοποίηση καρτελών πιάνοντας από οπουδήποτε, όλα τα popups σε στυλ Zen Agent, διορθώσεις audit.",
-      "date": "28/12/2026",
-      "status_en": "Production · in review",
-      "status_el": "Παραγωγή · σε έλεγχο",
-      "next_en": "Goes live after Play review approval.",
-      "next_el": "Βγαίνει live μετά την έγκριση του ελέγχου Play."
-    },
-    {
-      "key": "beta",
-      "version": "2.6.0",
-      "code": 106,
-      "notes_en": "Zen Agent full browser control: tabs, groups, bookmarks, downloads, settings, Tor/DNS and PDF actions, with confirmation for destructive actions and never any passwords.",
-      "notes_el": "Πλήρης έλεγχος browser από Zen Agent: καρτέλες, ομάδες, σελιδοδείκτες, λήψεις, ρυθμίσεις, Tor/DNS και ενέργειες PDF, με επιβεβαίωση για καταστροφικές ενέργειες και ποτέ κωδικούς.",
-      "date": "28/12/2026",
-      "status_en": "Open testing · in review",
-      "status_el": "Ανοικτή δοκιμή · σε έλεγχο",
-      "next_en": "Goes live to testers after Play review approval; 3.2.8 (prerelease) is queued for beta after a clean test and a separate OK.",
-      "next_el": "Βγαίνει live στους testers μετά την έγκριση του ελέγχου Play· επόμενη για beta η 3.2.8 (prerelease) μετά από καθαρό τεστ και ξεχωριστό OK."
-    },
-    {
-      "key": "prerelease",
-      "version": "3.2.8",
-      "code": 136,
-      "notes_en": "Latest GitHub build, before beta. Zen drawer send/image buttons keep a fixed circle instead of squeezing into ovals. Zen font fix, start page weather/news CORS fix and PiP rotation/menu fixes included. Public APK download from OxyZen-Releases.",
-      "notes_el": "Τελευταίο GitHub build, πριν τη beta. Τα κουμπιά αποστολής/εικόνας στο Zen drawer κρατούν σταθερό κύκλο αντί να συμπιέζονται σε οβάλ. Περιλαμβάνει διόρθωση γραμματοσειράς Zen, CORS καιρού/ειδήσεων αρχικής και διορθώσεις περιστροφής/μενού PiP. Δημόσια λήψη APK από το OxyZen-Releases.",
-      "date": "28/12/2026",
-      "status_en": "GitHub prerelease · public download",
-      "status_el": "GitHub prerelease · δημόσια λήψη",
-      "next_en": "Beta submission after a clean test and a separate OK.",
-      "next_el": "Υποβολή beta μετά από καθαρό τεστ και ξεχωριστό OK.",
-      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/tag/build-3.2.8-136"
-    },
-    {
-      "key": "local",
-      "version": "3.2.8",
-      "code": 136,
-      "notes_en": "Latest GitHub build, before beta. Zen drawer send/image buttons keep a fixed circle instead of squeezing into ovals. Zen font fix, start page weather/news CORS fix and PiP rotation/menu fixes included. Public APK download from OxyZen-Releases.",
-      "notes_el": "Τελευταίο GitHub build, πριν τη beta. Τα κουμπιά αποστολής/εικόνας στο Zen drawer κρατούν σταθερό κύκλο αντί να συμπιέζονται σε οβάλ. Περιλαμβάνει διόρθωση γραμματοσειράς Zen, CORS καιρού/ειδήσεων αρχικής και διορθώσεις περιστροφής/μενού PiP. Δημόσια λήψη APK από το OxyZen-Releases.",
-      "date": "28/12/2026",
-      "status_en": "Local · in development",
-      "status_el": "Τοπικό · σε ανάπτυξη",
-      "next_en": "Beta submission when the developer says ready.",
-      "next_el": "Υποβολή beta όταν ο developer πει έτοιμο."
-    }
-  ],
-  "history": [
-    {
-      "version": "2.4.0",
-      "code": 97,
-      "notes_en": "One WebView per tab, tab groups, quick drag menus, bookmarks on redesigned start page, Zen refresh.",
-      "notes_el": "Ένα WebView ανά καρτέλα, ομάδες καρτελών, γρήγορα drag μενού, σελιδοδείκτες σε ανανεωμένη αρχική, ανανέωση Zen.",
-      "date": "27/12/2026"
-    },
-    {
-      "version": "2.3.0",
-      "code": 84,
-      "notes_en": "Tor/blob downloads, PDF viewer print/save, download manager live progress, whole UI release-map style, M3 Expressive.",
-      "notes_el": "Λήψεις Tor/blob, PDF viewer εκτύπωση/αποθήκευση, διαχειριστής λήψεων ζωντανή πρόοδος, όλο UI σαν χάρτης, M3 Expressive.",
-      "date": "27/12/2026"
-    },
-    {
-      "version": "2.2.1",
-      "code": 48,
-      "notes_en": "Settings reorganised, one draggable Eruda gear, Zen watches YouTube links.",
-      "notes_el": "Ρυθμίσεις αναδιοργανωμένες, ένα γρανάζι Eruda, ο Zen βλέπει YouTube links.",
-      "date": "24/12/2026"
-    },
-    {
-      "version": "2.2.0",
-      "code": 36,
-      "notes_en": "Thumbnails fixed, in-app release map, manual debug report, ZenVault two-step login saving.",
-      "notes_el": "Διόρθωση μικρογραφιών, χάρτης εκδόσεων, χειροκίνητη αναφορά σφαλμάτων, ZenVault συνδέσεις δύο βημάτων.",
-      "date": "24/12/2026"
-    },
-    {
-      "version": "2.1.8",
-      "code": 34,
-      "notes_en": "Release map, Gmail login capture fix.",
-      "notes_el": "Χάρτης εκδόσεων, διόρθωση αποθήκευσης Gmail.",
-      "date": "23/12/2026"
-    },
-    {
-      "version": "2.1.6",
-      "code": 32,
-      "notes_en": "ZenVault polish, translations, masked password, copy and edit.",
-      "notes_el": "Περιποίηση ZenVault, μεταφράσεις, κωδικός με αστεράκια, αντιγραφή και επεξεργασία.",
-      "date": "23/12/2026"
-    },
-    {
-      "version": "2.1.5",
-      "code": 31,
-      "notes_en": "Local site icons, manual login capture into ZenVault.",
-      "notes_el": "Τοπικά εικονίδια, χειροκίνητη αποθήκευση στο ZenVault.",
-      "date": ""
-    },
-    {
-      "version": "2.1.4",
-      "code": 30,
-      "notes_en": "Local favicons everywhere, never fetched over network.",
-      "notes_el": "Τοπικά favicons παντού, ποτέ μέσω δικτύου.",
-      "date": ""
-    },
-    {
-      "version": "2.1.3",
-      "code": 29,
-      "notes_en": "ZenVault page polish and Handjet.",
-      "notes_el": "Περιποίηση σελίδας ZenVault και Handjet.",
-      "date": ""
-    },
-    {
-      "version": "2.1.2",
-      "code": 28,
-      "notes_en": "Real launcher icon restored.",
-      "notes_el": "Επαναφορά πραγματικού εικονιδίου.",
-      "date": ""
-    },
-    {
-      "version": "2.1.1",
-      "code": 27,
-      "notes_en": "First open-testing beta.",
-      "notes_el": "Πρώτη beta ανοικτής δοκιμής.",
-      "date": ""
-    }
-  ]
+ "updated": "2026-12-29",
+ "lanes": [
+  {
+   "key": "production",
+   "version": "2.5.0",
+   "code": 104,
+   "notes_en": "Autoplay media setting, grab-anywhere tab grouping, all popups in Zen Agent style, audit fixes.",
+   "notes_el": "Ρύθμιση autoplay πολυμέσων, ομαδοποίηση καρτελών πιάνοντας από οπουδήποτε, όλα τα popups σε στυλ Zen Agent, διορθώσεις audit.",
+   "date": "28/12/2026",
+   "status_en": "Production · in review",
+   "status_el": "Παραγωγή · σε έλεγχο",
+   "next_en": "Goes live after Play review approval.",
+   "next_el": "Βγαίνει live μετά την έγκριση του ελέγχου Play."
+  },
+  {
+   "key": "beta",
+   "version": "2.6.0",
+   "code": 106,
+   "notes_en": "Zen Agent full browser control: tabs, groups, bookmarks, downloads, settings, Tor/DNS and PDF actions, with confirmation for destructive actions and never any passwords.",
+   "notes_el": "Πλήρης έλεγχος browser από Zen Agent: καρτέλες, ομάδες, σελιδοδείκτες, λήψεις, ρυθμίσεις, Tor/DNS και ενέργειες PDF, με επιβεβαίωση για καταστροφικές ενέργειες και ποτέ κωδικούς.",
+   "date": "28/12/2026",
+   "status_en": "Open testing · in review",
+   "status_el": "Ανοικτή δοκιμή · σε έλεγχο",
+   "next_en": "Goes live to testers after Play review approval; 3.3.0 (prerelease) is queued for beta after a clean test and a separate OK.",
+   "next_el": "Βγαίνει live στους testers μετά την έγκριση του ελέγχου Play· επόμενη για beta η 3.3.0 (prerelease) μετά από καθαρό τεστ και ξεχωριστό OK."
+  },
+  {
+   "key": "prerelease",
+   "version": "3.3.0",
+   "code": 137,
+   "notes_en": "Latest GitHub build, before beta. New: Reader mode from the gear menu on every bar - clean article view extracted locally on the device, adjustable text size, offline saving of articles on the device, and an optional Zen summary that is sent to the Zen server only when tapped. Public APK download from OxyZen-Releases.",
+   "notes_el": "Τελευταίο GitHub build, πριν τη beta. Νέο: λειτουργία ανάγνωσης από το μενού γραναζιού σε κάθε μπάρα - καθαρή προβολή άρθρου με τοπική εξαγωγή στη συσκευή, ρυθμιζόμενο μέγεθος κειμένου, αποθήκευση άρθρων εκτός σύνδεσης στη συσκευή και προαιρετική σύνοψη Zen που στέλνεται στον διακομιστή Zen μόνο με πάτημα. Δημόσια λήψη APK από το OxyZen-Releases.",
+   "date": "29/12/2026",
+   "status_en": "GitHub prerelease · public download",
+   "status_el": "GitHub prerelease · δημόσια λήψη",
+   "next_en": "Beta submission after a clean test and a separate OK.",
+   "next_el": "Υποβολή beta μετά από καθαρό τεστ και ξεχωριστό OK.",
+   "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/tag/build-3.3.0-137"
+  },
+  {
+   "key": "local",
+   "version": "3.3.0",
+   "code": 137,
+   "notes_en": "Latest GitHub build, before beta. New: Reader mode from the gear menu on every bar - clean article view extracted locally on the device, adjustable text size, offline saving of articles on the device, and an optional Zen summary that is sent to the Zen server only when tapped. Public APK download from OxyZen-Releases.",
+   "notes_el": "Τελευταίο GitHub build, πριν τη beta. Νέο: λειτουργία ανάγνωσης από το μενού γραναζιού σε κάθε μπάρα - καθαρή προβολή άρθρου με τοπική εξαγωγή στη συσκευή, ρυθμιζόμενο μέγεθος κειμένου, αποθήκευση άρθρων εκτός σύνδεσης στη συσκευή και προαιρετική σύνοψη Zen που στέλνεται στον διακομιστή Zen μόνο με πάτημα. Δημόσια λήψη APK από το OxyZen-Releases.",
+   "date": "29/12/2026",
+   "status_en": "Local · in development",
+   "status_el": "Τοπικό · σε ανάπτυξη",
+   "next_en": "Beta submission when the developer says ready.",
+   "next_el": "Υποβολή beta όταν ο developer πει έτοιμο."
+  }
+ ],
+ "history": [
+  {
+   "version": "2.4.0",
+   "code": 97,
+   "notes_en": "One WebView per tab, tab groups, quick drag menus, bookmarks on redesigned start page, Zen refresh.",
+   "notes_el": "Ένα WebView ανά καρτέλα, ομάδες καρτελών, γρήγορα drag μενού, σελιδοδείκτες σε ανανεωμένη αρχική, ανανέωση Zen.",
+   "date": "27/12/2026"
+  },
+  {
+   "version": "2.3.0",
+   "code": 84,
+   "notes_en": "Tor/blob downloads, PDF viewer print/save, download manager live progress, whole UI release-map style, M3 Expressive.",
+   "notes_el": "Λήψεις Tor/blob, PDF viewer εκτύπωση/αποθήκευση, διαχειριστής λήψεων ζωντανή πρόοδος, όλο UI σαν χάρτης, M3 Expressive.",
+   "date": "27/12/2026"
+  },
+  {
+   "version": "2.2.1",
+   "code": 48,
+   "notes_en": "Settings reorganised, one draggable Eruda gear, Zen watches YouTube links.",
+   "notes_el": "Ρυθμίσεις αναδιοργανωμένες, ένα γρανάζι Eruda, ο Zen βλέπει YouTube links.",
+   "date": "24/12/2026"
+  },
+  {
+   "version": "2.2.0",
+   "code": 36,
+   "notes_en": "Thumbnails fixed, in-app release map, manual debug report, ZenVault two-step login saving.",
+   "notes_el": "Διόρθωση μικρογραφιών, χάρτης εκδόσεων, χειροκίνητη αναφορά σφαλμάτων, ZenVault συνδέσεις δύο βημάτων.",
+   "date": "24/12/2026"
+  },
+  {
+   "version": "2.1.8",
+   "code": 34,
+   "notes_en": "Release map, Gmail login capture fix.",
+   "notes_el": "Χάρτης εκδόσεων, διόρθωση αποθήκευσης Gmail.",
+   "date": "23/12/2026"
+  },
+  {
+   "version": "2.1.6",
+   "code": 32,
+   "notes_en": "ZenVault polish, translations, masked password, copy and edit.",
+   "notes_el": "Περιποίηση ZenVault, μεταφράσεις, κωδικός με αστεράκια, αντιγραφή και επεξεργασία.",
+   "date": "23/12/2026"
+  },
+  {
+   "version": "2.1.5",
+   "code": 31,
+   "notes_en": "Local site icons, manual login capture into ZenVault.",
+   "notes_el": "Τοπικά εικονίδια, χειροκίνητη αποθήκευση στο ZenVault.",
+   "date": ""
+  },
+  {
+   "version": "2.1.4",
+   "code": 30,
+   "notes_en": "Local favicons everywhere, never fetched over network.",
+   "notes_el": "Τοπικά favicons παντού, ποτέ μέσω δικτύου.",
+   "date": ""
+  },
+  {
+   "version": "2.1.3",
+   "code": 29,
+   "notes_en": "ZenVault page polish and Handjet.",
+   "notes_el": "Περιποίηση σελίδας ZenVault και Handjet.",
+   "date": ""
+  },
+  {
+   "version": "2.1.2",
+   "code": 28,
+   "notes_en": "Real launcher icon restored.",
+   "notes_el": "Επαναφορά πραγματικού εικονιδίου.",
+   "date": ""
+  },
+  {
+   "version": "2.1.1",
+   "code": 27,
+   "notes_en": "First open-testing beta.",
+   "notes_el": "Πρώτη beta ανοικτής δοκιμής.",
+   "date": ""
+  }
+ ]
 }
