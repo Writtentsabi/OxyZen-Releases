@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "lanes": [
   {
    "key": "production",
-   "version": "2.5.0",
-   "code": 104,
-   "notes_en": "Autoplay media setting, grab-anywhere tab grouping, all popups in Zen Agent style, audit fixes.",
-   "notes_el": "Ρύθμιση autoplay πολυμέσων, ομαδοποίηση καρτελών πιάνοντας από οπουδήποτε, όλα τα popups σε στυλ Zen Agent, διορθώσεις audit.",
-   "date": "28/12/2026",
-   "status_en": "Production · live",
-   "status_el": "Παραγωγή · live",
-   "next_en": "Live for everyone since 28/12/2026.",
-   "next_el": "Live για όλους από 28/12/2026."
-  },
-  {
-   "key": "beta",
    "version": "2.6.0",
    "code": 106,
    "notes_en": "Zen Agent full browser control: tabs, groups, bookmarks, downloads, settings, Tor/DNS and PDF actions, with confirmation for destructive actions and never any passwords.",
    "notes_el": "Πλήρης έλεγχος browser από Zen Agent: καρτέλες, ομάδες, σελιδοδείκτες, λήψεις, ρυθμίσεις, Tor/DNS και ενέργειες PDF, με επιβεβαίωση για καταστροφικές ενέργειες και ποτέ κωδικούς.",
-   "date": "28/12/2026",
-   "status_en": "Open testing · in review",
-   "status_el": "Ανοικτή δοκιμή · σε έλεγχο",
-   "next_en": "Goes live to testers after Play review approval; 3.4.3 (prerelease) is queued for beta after a clean test and a separate OK.",
-   "next_el": "Βγαίνει live στους testers μετά την έγκριση του ελέγχου Play· επόμενη για beta η 3.4.3 (prerelease) μετά από καθαρό τεστ και ξεχωριστό OK."
+   "date": "30/12/2026",
+   "status_en": "Production · live",
+   "status_el": "Παραγωγή · live",
+   "next_en": "Live for everyone since 30/12/2026.",
+   "next_el": "Live για όλους από 30/12/2026."
+  },
+  {
+   "key": "beta",
+   "version": "2.7.0",
+   "code": 107,
+   "notes_en": "Zen Agent in the main Zen chat.",
+   "notes_el": "Zen Agent στην κύρια συνομιλία Zen.",
+   "date": "30/12/2026",
+   "status_en": "Open testing · live",
+   "status_el": "Ανοικτή δοκιμή · live",
+   "next_en": "Live to testers since 30/12/2026.",
+   "next_el": "Live στους testers από 30/12/2026."
   },
   {
    "key": "prerelease",
