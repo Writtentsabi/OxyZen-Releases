@@ -27,14 +27,15 @@
     },
     {
       "key": "prerelease",
-      "version": "3.5.0",
-      "code": 149,
-      "notes_en": "File tools, layout/share fixes, gear hold-drag mapping, Reader consent filter narrowed so articles are found again.",
-      "notes_el": "Εργαλεία αρχείων, διορθώσεις layout/κοινοποίησης, αντιστοίχιση gear hold-drag, φίλτρο cookies Reader στενότερο ώστε άρθρα να βρίσκονται ξανά.",
+      "version": "3.6.0",
+      "code": 154,
+      "mandatory": false,
+      "notes_en": "Zen Pro, owner unlimited, file summary.",
+      "notes_el": "Zen Pro, ιδιοκτήτης απεριόριστο, σύνοψη αρχείων.",
       "date": "30/12/2026",
       "status_en": "GitHub prerelease · public download",
       "status_el": "GitHub prerelease · δημόσια λήψη",
-      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/download/build-3.5.0-149/OxyZen_Browser_3.5.0_149.apk",
+      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/download/build-3.6.0-154/OxyZen_Browser_3.6.0_154.apk",
       "next_en": "Public GitHub prerelease; promotion to beta/production pending.",
       "next_el": "Δημόσιο GitHub prerelease· εκκρεμεί προώθηση σε beta/production."
     }
