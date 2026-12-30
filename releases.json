@@ -28,13 +28,13 @@
     {
       "key": "prerelease",
       "version": "3.5.0",
-      "code": 147,
-      "notes_en": "Cumulative pre-release: file tools, layout, share and label refinements.",
-      "notes_el": "Σωρευτική προδημοσίευση: εργαλεία αρχείων και βελτιώσεις διάταξης, κοινής χρήσης και ετικετών.",
+      "code": 149,
+      "notes_en": "File tools, layout/share fixes, gear hold-drag mapping, Reader consent filter narrowed so articles are found again.",
+      "notes_el": "Εργαλεία αρχείων, διορθώσεις layout/κοινοποίησης, αντιστοίχιση gear hold-drag, φίλτρο cookies Reader στενότερο ώστε άρθρα να βρίσκονται ξανά.",
       "date": "30/12/2026",
       "status_en": "GitHub prerelease · public download",
       "status_el": "GitHub prerelease · δημόσια λήψη",
-      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/download/build-3.5.0-147/OxyZen_Browser_3.5.0_147.apk",
+      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/download/build-3.5.0-149/OxyZen_Browser_3.5.0_149.apk",
       "next_en": "Public GitHub prerelease; promotion to beta/production pending.",
       "next_el": "Δημόσιο GitHub prerelease· εκκρεμεί προώθηση σε beta/production."
     }
