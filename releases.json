@@ -28,16 +28,16 @@
     {
       "key": "prerelease",
       "version": "3.8.0",
-      "code": 170,
+      "code": 171,
       "mandatory": false,
-      "notes_en": "Incognito tabs with identity popup in the address field, plus an APK install fix.",
-      "notes_el": "Καρτέλες ανώνυμης περιήγησης με αναδυόμενο παράθυρο ταυτότητας στο πεδίο διεύθυνσης, καθώς και διόρθωση εγκατάστασης APK.",
+      "notes_en": "Incognito tabs with identity popup in the address field, plus an APK install fix and a release-map freshness fix.",
+      "notes_el": "Καρτέλες ανώνυμης περιήγησης με αναδυόμενο παράθυρο ταυτότητας στο πεδίο διεύθυνσης, καθώς και διόρθωση εγκατάστασης APK και διόρθωση φρεσκάδας χάρτη εκδόσεων.",
       "date": "31/12/2026",
       "status_en": "GitHub prerelease · public download",
       "status_el": "GitHub prerelease · δημόσια λήψη",
       "next_en": "Public prerelease for testing; not on Google Play.",
       "next_el": "Δημόσιο prerelease για δοκιμή· όχι στο Google Play.",
-      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/download/build-3.8.0-170/OxyZen_Browser_3.8.0_170.apk"
+      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/download/build-3.8.0-171/OxyZen_Browser_3.8.0_171.apk"
     }
   ]
 }
