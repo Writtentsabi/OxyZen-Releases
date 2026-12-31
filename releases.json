@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "lanes": [
     {
       "key": "production",
@@ -27,17 +27,17 @@
     },
     {
       "key": "prerelease",
-      "version": "3.6.0",
-      "code": 155,
+      "version": "3.7.0",
+      "code": 157,
       "mandatory": false,
-      "notes_en": "Zen Pro polish.",
-      "notes_el": "Βελτιώσεις Zen Pro.",
-      "date": "30/12/2026",
+      "notes_en": "Firefox group behaviour: drag-into, rearrange and search.",
+      "notes_el": "Συμπεριφορά ομάδων Firefox: drag-into, αναδιάταξη και αναζήτηση.",
+      "date": "31/12/2026",
       "status_en": "GitHub prerelease · public download",
       "status_el": "GitHub prerelease · δημόσια λήψη",
-      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/download/build-3.6.0-155/OxyZen_Browser_3.6.0_155.apk",
-      "next_en": "Public GitHub prerelease; promotion to beta/production pending.",
-      "next_el": "Δημόσιο GitHub prerelease· εκκρεμεί προώθηση σε beta/production."
+      "next_en": "Public prerelease for testing; not on Google Play.",
+      "next_el": "Δημόσιο prerelease για δοκιμή· όχι στο Google Play.",
+      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/download/build-3.7.0-157/OxyZen_Browser_3.7.0_157.apk"
     }
   ]
 }
