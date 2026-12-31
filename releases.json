@@ -28,16 +28,16 @@
     {
       "key": "prerelease",
       "version": "3.7.0",
-      "code": 159,
+      "code": 161,
       "mandatory": false,
-      "notes_en": "Tab groups: overview card, search in group, undo, tab-list fix. Bookmarks segment in tabs tray.",
-      "notes_el": "Ομάδες καρτελών: κάρτα επισκόπησης, αναζήτηση στην ομάδα, αναίρεση, διόρθωση λίστας καρτελών. Τμήμα σελιδοδεικτών στο tabs tray.",
+      "notes_en": "M3 Expressive motion in TabsActivity: staggered list entry, add/remove animations, swipe-to-dismiss with undo, animated tab count.",
+      "notes_el": "M3 Expressive κίνηση στο TabsActivity: σταδιακή είσοδος λίστας, animations προσθήκης/αφαίρεσης, swipe-to-dismiss με αναίρεση, κινούμενος αριθμός καρτελών.",
       "date": "31/12/2026",
       "status_en": "GitHub prerelease · public download",
       "status_el": "GitHub prerelease · δημόσια λήψη",
       "next_en": "Public prerelease for testing; not on Google Play.",
       "next_el": "Δημόσιο prerelease για δοκιμή· όχι στο Google Play.",
-      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/download/build-3.7.0-159/OxyZen_Browser_3.7.0_159.apk"
+      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/download/build-3.7.0-161/OxyZen_Browser_3.7.0_161.apk"
     }
   ]
 }
