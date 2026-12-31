@@ -28,16 +28,16 @@
     {
       "key": "prerelease",
       "version": "3.7.0",
-      "code": 157,
+      "code": 159,
       "mandatory": false,
-      "notes_en": "Firefox group behaviour: drag-into, rearrange and search.",
-      "notes_el": "Συμπεριφορά ομάδων Firefox: drag-into, αναδιάταξη και αναζήτηση.",
+      "notes_en": "Tab groups: overview card, search in group, undo, tab-list fix. Bookmarks segment in tabs tray.",
+      "notes_el": "Ομάδες καρτελών: κάρτα επισκόπησης, αναζήτηση στην ομάδα, αναίρεση, διόρθωση λίστας καρτελών. Τμήμα σελιδοδεικτών στο tabs tray.",
       "date": "31/12/2026",
       "status_en": "GitHub prerelease · public download",
       "status_el": "GitHub prerelease · δημόσια λήψη",
       "next_en": "Public prerelease for testing; not on Google Play.",
       "next_el": "Δημόσιο prerelease για δοκιμή· όχι στο Google Play.",
-      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/download/build-3.7.0-157/OxyZen_Browser_3.7.0_157.apk"
+      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/download/build-3.7.0-159/OxyZen_Browser_3.7.0_159.apk"
     }
   ]
 }
