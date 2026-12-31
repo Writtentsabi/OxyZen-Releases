@@ -3,41 +3,41 @@
   "lanes": [
     {
       "key": "production",
-      "version": "2.6.0",
-      "code": 106,
-      "notes_en": "Zen Agent full browser control: tabs, groups, bookmarks, downloads, settings, Tor/DNS and PDF actions, with confirmation for destructive actions and never any passwords.",
-      "notes_el": "Πλήρης έλεγχος browser από Zen Agent: καρτέλες, ομάδες, σελιδοδείκτες, λήψεις, ρυθμίσεις, Tor/DNS και ενέργειες PDF, με επιβεβαίωση για καταστροφικές ενέργειες και ποτέ κωδικούς.",
-      "date": "30/12/2026",
-      "status_en": "Production · live",
-      "status_el": "Παραγωγή · live",
-      "next_en": "Live for everyone since 30/12/2026.",
-      "next_el": "Live για όλους από 30/12/2026."
+      "version": "3.7.2",
+      "code": 167,
+      "notes_en": "Security and stability fixes: ZenVault auth-bound key, pdf.js update, adblock/VPN DNS hardening and translation detection improvements.",
+      "notes_el": "Διορθώσεις ασφάλειας και σταθερότητας: κλειδί ZenVault δεσμευμένο στην αυθεντικοποίηση, ενημέρωση pdf.js, ενίσχυση adblock/VPN DNS και βελτιώσεις ανίχνευσης μετάφρασης.",
+      "date": "31/12/2026",
+      "status_en": "Production · in review",
+      "status_el": "Παραγωγή · σε έλεγχο",
+      "next_en": "In review; will go live for everyone after approval.",
+      "next_el": "Σε έλεγχο· θα γίνει live για όλους μετά την έγκριση."
     },
     {
       "key": "beta",
-      "version": "2.7.0",
-      "code": 107,
-      "notes_en": "Zen Agent in the main Zen chat.",
-      "notes_el": "Zen Agent στην κύρια συνομιλία Zen.",
-      "date": "30/12/2026",
-      "status_en": "Open testing · live",
-      "status_el": "Ανοικτή δοκιμή · live",
-      "next_en": "Live to testers since 30/12/2026.",
-      "next_el": "Live στους testers από 30/12/2026."
+      "version": "3.8.0",
+      "code": 170,
+      "notes_en": "Incognito tabs with identity popup in the address field, plus an APK install fix.",
+      "notes_el": "Καρτέλες ανώνυμης περιήγησης με αναδυόμενο παράθυρο ταυτότητας στο πεδίο διεύθυνσης, καθώς και διόρθωση εγκατάστασης APK.",
+      "date": "31/12/2026",
+      "status_en": "Open testing · in review",
+      "status_el": "Ανοικτή δοκιμή · σε έλεγχο",
+      "next_en": "In review; will go live to testers after approval.",
+      "next_el": "Σε έλεγχο· θα γίνει live στους testers μετά την έγκριση."
     },
     {
       "key": "prerelease",
-      "version": "3.7.0",
-      "code": 161,
+      "version": "3.8.0",
+      "code": 170,
       "mandatory": false,
-      "notes_en": "M3 Expressive motion in TabsActivity: staggered list entry, add/remove animations, swipe-to-dismiss with undo, animated tab count.",
-      "notes_el": "M3 Expressive κίνηση στο TabsActivity: σταδιακή είσοδος λίστας, animations προσθήκης/αφαίρεσης, swipe-to-dismiss με αναίρεση, κινούμενος αριθμός καρτελών.",
+      "notes_en": "Incognito tabs with identity popup in the address field, plus an APK install fix.",
+      "notes_el": "Καρτέλες ανώνυμης περιήγησης με αναδυόμενο παράθυρο ταυτότητας στο πεδίο διεύθυνσης, καθώς και διόρθωση εγκατάστασης APK.",
       "date": "31/12/2026",
       "status_en": "GitHub prerelease · public download",
       "status_el": "GitHub prerelease · δημόσια λήψη",
       "next_en": "Public prerelease for testing; not on Google Play.",
       "next_el": "Δημόσιο prerelease για δοκιμή· όχι στο Google Play.",
-      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/download/build-3.7.0-161/OxyZen_Browser_3.7.0_161.apk"
+      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/download/build-3.8.0-170/OxyZen_Browser_3.8.0_170.apk"
     }
   ]
 }
