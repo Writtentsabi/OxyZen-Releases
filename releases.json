@@ -27,17 +27,17 @@
     },
     {
       "key": "prerelease",
-      "version": "3.8.0",
-      "code": 173,
+      "version": "3.8.1",
+      "code": 174,
       "mandatory": false,
-      "notes_en": "Tabs segment icon stays visible while selecting tabs.",
-      "notes_el": "Το εικονίδιο του τμήματος Καρτέλες παραμένει ορατό κατά την επιλογή καρτελών.",
+      "notes_en": "Audit fixes: incognito isolation, Tor fail-closed, FileShare/APK-installer hardening and server security.",
+      "notes_el": "Διορθώσεις ελέγχου: απομόνωση ανώνυμης περιήγησης, Tor fail-closed, ενίσχυση FileShare/εγκαταστάτη APK και ασφάλεια διακομιστή.",
       "date": "01/01/2027",
       "status_en": "GitHub prerelease · public download",
       "status_el": "GitHub prerelease · δημόσια λήψη",
       "next_en": "Public prerelease for testing; not on Google Play.",
       "next_el": "Δημόσιο prerelease για δοκιμή· όχι στο Google Play.",
-      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/download/build-3.8.0-173/OxyZen_Browser_3.8.0_173.apk"
+      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/download/build-3.8.1-174/OxyZen_Browser_3.8.1_174.apk"
     }
   ]
 }
