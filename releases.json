@@ -27,17 +27,17 @@
     },
     {
       "key": "prerelease",
-      "version": "3.8.1",
-      "code": 174,
+      "version": "3.9.0",
+      "code": 176,
       "mandatory": false,
-      "notes_en": "Audit fixes: incognito isolation, Tor fail-closed, FileShare/APK-installer hardening and server security.",
-      "notes_el": "Διορθώσεις ελέγχου: απομόνωση ανώνυμης περιήγησης, Tor fail-closed, ενίσχυση FileShare/εγκαταστάτη APK και ασφάλεια διακομιστή.",
+      "notes_en": "• Added an Android Auto media service.\n• Voice Zen summary with text-to-speech.\n• In-app voice summary test button.",
+      "notes_el": "• Προσθήκη υπηρεσίας πολυμέσων Android Auto.\n• Φωνητική σύνοψη Zen με μετατροπή κειμένου σε ομιλία.\n• Κουμπί δοκιμής φωνητικής σύνοψης μέσα στην εφαρμογή.",
       "date": "01/01/2027",
       "status_en": "GitHub prerelease · public download",
       "status_el": "GitHub prerelease · δημόσια λήψη",
       "next_en": "Public prerelease for testing; not on Google Play.",
       "next_el": "Δημόσιο prerelease για δοκιμή· όχι στο Google Play.",
-      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/download/build-3.8.1-174/OxyZen_Browser_3.8.1_174.apk"
+      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/download/build-3.9.0-176/OxyZen_Browser_3.9.0_176.apk"
     }
   ]
 }
