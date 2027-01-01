@@ -28,16 +28,16 @@
     {
       "key": "prerelease",
       "version": "3.9.0",
-      "code": 177,
+      "code": 179,
       "mandatory": false,
-      "notes_en": "• One Zen voice in Reader and Android Auto.\n• Added an Android Auto media service.\n• Voice Zen summary with text-to-speech.\n• In-app voice summary test button.",
-      "notes_el": "• Ενιαία φωνή Zen στον Αναγνώστη και στο Android Auto.\n• Προσθήκη υπηρεσίας πολυμέσων Android Auto.\n• Φωνητική σύνοψη Zen με μετατροπή κειμένου σε ομιλία.\n• Κουμπί δοκιμής φωνητικής σύνοψης μέσα στην εφαρμογή.",
+      "notes_en": "• One Zen voice in Reader and Android Auto.\n• Added an Android Auto media service.\n• Voice Zen summary with text-to-speech.\n• In-app voice summary test button.\n• Reader summary voice UI like Assistant, shimmer while audio loads.\n• Single No-group header with real count, dark-page tab previews.",
+      "notes_el": "• Ενιαία φωνή Zen στον Αναγνώστη και στο Android Auto.\n• Προσθήκη υπηρεσίας πολυμέσων Android Auto.\n• Φωνητική σύνοψη Zen με μετατροπή κειμένου σε ομιλία.\n• Κουμπί δοκιμής φωνητικής σύνοψης μέσα στην εφαρμογή.\n• Φωνητικό UI σύνοψης Reader όπως ο Assistant, shimmer όσο φορτώνει ο ήχος.\n• Μία επικεφαλίδα No-group με πραγματικό πλήθος, προεπισκοπήσεις καρτελών σε σκοτεινές σελίδες.",
       "date": "01/01/2027",
       "status_en": "GitHub prerelease · public download",
       "status_el": "GitHub prerelease · δημόσια λήψη",
       "next_en": "Public prerelease for testing; not on Google Play.",
       "next_el": "Δημόσιο prerelease για δοκιμή· όχι στο Google Play.",
-      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/download/build-3.9.0-177/OxyZen_Browser_3.9.0_177.apk"
+      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/download/build-3.9.0-179/OxyZen_Browser_3.9.0_179.apk"
     }
   ]
 }
