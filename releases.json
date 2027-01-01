@@ -5,8 +5,8 @@
       "key": "production",
       "version": "3.7.2",
       "code": 167,
-      "notes_en": "Security and stability fixes: ZenVault auth-bound key, pdf.js update, adblock/VPN DNS hardening and translation detection improvements.",
-      "notes_el": "Διορθώσεις ασφάλειας και σταθερότητας: κλειδί ZenVault δεσμευμένο στην αυθεντικοποίηση, ενημέρωση pdf.js, ενίσχυση adblock/VPN DNS και βελτιώσεις ανίχνευσης μετάφρασης.",
+      "notes_en": "Security and stability fixes: ZenVault auth-bound key, pdf.js update, adblock/VPN DNS hardening.",
+      "notes_el": "Διορθώσεις ασφάλειας και σταθερότητας: κλειδί ZenVault δεσμευμένο στην αυθεντικοποίηση, ενημέρωση pdf.js, ενίσχυση adblock/VPN DNS.",
       "date": "01/01/2027",
       "status_en": "Production · live",
       "status_el": "Παραγωγή · live",
@@ -28,16 +28,16 @@
     {
       "key": "prerelease",
       "version": "3.9.0",
-      "code": 176,
+      "code": 177,
       "mandatory": false,
-      "notes_en": "• Added an Android Auto media service.\n• Voice Zen summary with text-to-speech.\n• In-app voice summary test button.",
-      "notes_el": "• Προσθήκη υπηρεσίας πολυμέσων Android Auto.\n• Φωνητική σύνοψη Zen με μετατροπή κειμένου σε ομιλία.\n• Κουμπί δοκιμής φωνητικής σύνοψης μέσα στην εφαρμογή.",
+      "notes_en": "• One Zen voice in Reader and Android Auto.\n• Added an Android Auto media service.\n• Voice Zen summary with text-to-speech.\n• In-app voice summary test button.",
+      "notes_el": "• Ενιαία φωνή Zen στον Αναγνώστη και στο Android Auto.\n• Προσθήκη υπηρεσίας πολυμέσων Android Auto.\n• Φωνητική σύνοψη Zen με μετατροπή κειμένου σε ομιλία.\n• Κουμπί δοκιμής φωνητικής σύνοψης μέσα στην εφαρμογή.",
       "date": "01/01/2027",
       "status_en": "GitHub prerelease · public download",
       "status_el": "GitHub prerelease · δημόσια λήψη",
-      "next_en": "Public prerelease for testing; not on Google Play.",
-      "next_el": "Δημόσιο prerelease για δοκιμή· όχι στο Google Play.",
-      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/download/build-3.9.0-176/OxyZen_Browser_3.9.0_176.apk"
+      "next_en": "Download the APK directly from GitHub Releases.",
+      "next_el": "Κατεβάστε το APK απευθείας από τα GitHub Releases.",
+      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/download/build-3.9.0-177/OxyZen_Browser_3.9.0_177.apk"
     }
   ]
 }
