@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "lanes": [
     {
       "key": "production",
@@ -7,11 +7,11 @@
       "code": 167,
       "notes_en": "Security and stability fixes: ZenVault auth-bound key, pdf.js update, adblock/VPN DNS hardening and translation detection improvements.",
       "notes_el": "Διορθώσεις ασφάλειας και σταθερότητας: κλειδί ZenVault δεσμευμένο στην αυθεντικοποίηση, ενημέρωση pdf.js, ενίσχυση adblock/VPN DNS και βελτιώσεις ανίχνευσης μετάφρασης.",
-      "date": "31/12/2026",
-      "status_en": "Production · in review",
-      "status_el": "Παραγωγή · σε έλεγχο",
-      "next_en": "In review; will go live for everyone after approval.",
-      "next_el": "Σε έλεγχο· θα γίνει live για όλους μετά την έγκριση."
+      "date": "01/01/2027",
+      "status_en": "Production · live",
+      "status_el": "Παραγωγή · live",
+      "next_en": "Live for everyone on Google Play.",
+      "next_el": "Live για όλους στο Google Play."
     },
     {
       "key": "beta",
@@ -19,11 +19,11 @@
       "code": 170,
       "notes_en": "Incognito tabs with identity popup in the address field, plus an APK install fix.",
       "notes_el": "Καρτέλες ανώνυμης περιήγησης με αναδυόμενο παράθυρο ταυτότητας στο πεδίο διεύθυνσης, καθώς και διόρθωση εγκατάστασης APK.",
-      "date": "31/12/2026",
-      "status_en": "Open testing · in review",
-      "status_el": "Ανοικτή δοκιμή · σε έλεγχο",
-      "next_en": "In review; will go live to testers after approval.",
-      "next_el": "Σε έλεγχο· θα γίνει live στους testers μετά την έγκριση."
+      "date": "01/01/2027",
+      "status_en": "Open testing · live",
+      "status_el": "Ανοικτή δοκιμή · live",
+      "next_en": "Live to testers on Google Play.",
+      "next_el": "Live στους testers στο Google Play."
     },
     {
       "key": "prerelease",
