@@ -1,43 +1,43 @@
 {
-  "updated": "2027-01-01",
   "lanes": [
     {
-      "key": "production",
-      "version": "3.7.2",
       "code": 167,
-      "notes_en": "Security and stability fixes: ZenVault auth-bound key, pdf.js update, adblock/VPN DNS hardening and translation detection improvements.",
-      "notes_el": "Διορθώσεις ασφάλειας και σταθερότητας: κλειδί ZenVault δεσμευμένο στην αυθεντικοποίηση, ενημέρωση pdf.js, ενίσχυση adblock/VPN DNS και βελτιώσεις ανίχνευσης μετάφρασης.",
       "date": "01/01/2027",
-      "status_en": "Production · live",
-      "status_el": "Παραγωγή · live",
+      "key": "production",
+      "next_el": "Live για όλους στο Google Play.",
       "next_en": "Live for everyone on Google Play.",
-      "next_el": "Live για όλους στο Google Play."
+      "notes_el": "Διορθώσεις ασφάλειας και σταθερότητας: κλειδί ZenVault δεσμευμένο στην αυθεντικοποίηση, ενημέρωση pdf.js, ενίσχυση adblock/VPN DNS και βελτιώσεις ανίχνευσης μετάφρασης.",
+      "notes_en": "Security and stability fixes: ZenVault auth-bound key, pdf.js update, adblock/VPN DNS hardening and translation detection improvements.",
+      "status_el": "Παραγωγή · live",
+      "status_en": "Production · live",
+      "version": "3.7.2"
     },
     {
-      "key": "beta",
-      "version": "3.8.0",
       "code": 170,
-      "notes_en": "Incognito tabs with identity popup in the address field, plus an APK install fix.",
-      "notes_el": "Καρτέλες ανώνυμης περιήγησης με αναδυόμενο παράθυρο ταυτότητας στο πεδίο διεύθυνσης, καθώς και διόρθωση εγκατάστασης APK.",
       "date": "01/01/2027",
-      "status_en": "Open testing · live",
-      "status_el": "Ανοικτή δοκιμή · live",
+      "key": "beta",
+      "next_el": "Live στους testers στο Google Play.",
       "next_en": "Live to testers on Google Play.",
-      "next_el": "Live στους testers στο Google Play."
+      "notes_el": "Καρτέλες ανώνυμης περιήγησης με αναδυόμενο παράθυρο ταυτότητας στο πεδίο διεύθυνσης, καθώς και διόρθωση εγκατάστασης APK.",
+      "notes_en": "Incognito tabs with identity popup in the address field, plus an APK install fix.",
+      "status_el": "Ανοικτή δοκιμή · live",
+      "status_en": "Open testing · live",
+      "version": "3.8.0"
     },
     {
+      "code": 180,
+      "date": "02/01/2027",
+      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/download/build-3.9.0-180/OxyZen_Browser_3.9.0_180.apk",
       "key": "prerelease",
-      "version": "3.9.0",
-      "code": 179,
       "mandatory": false,
-      "notes_en": "• One Zen voice in Reader and Android Auto.\n• Added an Android Auto media service.\n• Voice Zen summary with text-to-speech.\n• In-app voice summary test button.\n• Reader summary voice UI like Assistant, shimmer while audio loads.\n• Single No-group header with real count, dark-page tab previews.",
-      "notes_el": "• Ενιαία φωνή Zen στον Αναγνώστη και στο Android Auto.\n• Προσθήκη υπηρεσίας πολυμέσων Android Auto.\n• Φωνητική σύνοψη Zen με μετατροπή κειμένου σε ομιλία.\n• Κουμπί δοκιμής φωνητικής σύνοψης μέσα στην εφαρμογή.\n• Φωνητικό UI σύνοψης Reader όπως ο Assistant, shimmer όσο φορτώνει ο ήχος.\n• Μία επικεφαλίδα No-group με πραγματικό πλήθος, προεπισκοπήσεις καρτελών σε σκοτεινές σελίδες.",
-      "date": "01/01/2027",
-      "status_en": "GitHub prerelease · public download",
-      "status_el": "GitHub prerelease · δημόσια λήψη",
-      "next_en": "Public prerelease for testing; not on Google Play.",
       "next_el": "Δημόσιο prerelease για δοκιμή· όχι στο Google Play.",
-      "download_url": "https://github.com/Writtentsabi/OxyZen-Releases/releases/download/build-3.9.0-179/OxyZen_Browser_3.9.0_179.apk"
+      "next_en": "Public prerelease for testing; not on Google Play.",
+      "notes_el": "• Ενιαία φωνή Zen στον Αναγνώστη και στο Android Auto.\n• Προσθήκη υπηρεσίας πολυμέσων Android Auto.\n• Φωνητική σύνοψη Zen με μετατροπή κειμένου σε ομιλία.\n• Κουμπί δοκιμής φωνητικής σύνοψης μέσα στην εφαρμογή.\n• Φωνητικό UI σύνοψης Reader όπως ο Assistant, shimmer όσο φορτώνει ο ήχος.\n• Μία επικεφαλίδα No-group με πραγματικό πλήθος, προεπισκοπήσεις καρτελών σε σκοτεινές σελίδες.\n• Η σύνοψη Reader παίζει στο παρασκήνιο με χειριστήρια πολυμέσων, από την ίδια υπηρεσία με το Android Auto.",
+      "notes_en": "• One Zen voice in Reader and Android Auto.\n• Added an Android Auto media service.\n• Voice Zen summary with text-to-speech.\n• In-app voice summary test button.\n• Reader summary voice UI like Assistant, shimmer while audio loads.\n• Single No-group header with real count, dark-page tab previews.\n• Reader summary plays in the background with media controls, through the same service as Android Auto.",
+      "status_el": "GitHub prerelease · δημόσια λήψη",
+      "status_en": "GitHub prerelease · public download",
+      "version": "3.9.0"
     }
-  ]
+  ],
+  "updated": "2027-01-02"
 }
